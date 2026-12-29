@@ -1,0 +1,68 @@
+Resumen de la sonda (corrida a1f-20261121b-p3-ingesta-distribuida-r1)
+Operadores: 30, duracion: 780 s
+Cliente.VigilanciaSeg: 0 (0 = sin vigilancia)
+Notificaciones recibidas (una por cambio): 1776, descartadas por tope: 0
+Notificaciones de zona NO asignada al operador: 0
+Observadores suscritos: 30
+  operador01 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=57 resuscripciones=0
+  operador02 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=53 resuscripciones=0
+  operador03 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=62 resuscripciones=0
+  operador04 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=66 resuscripciones=0
+  operador05 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=57 resuscripciones=0
+  operador06 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=53 resuscripciones=0
+  operador07 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=62 resuscripciones=0
+  operador08 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=66 resuscripciones=0
+  operador09 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=57 resuscripciones=0
+  operador10 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=53 resuscripciones=0
+  operador11 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=62 resuscripciones=0
+  operador12 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=66 resuscripciones=0
+  operador13 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=57 resuscripciones=0
+  operador14 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=53 resuscripciones=0
+  operador15 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=62 resuscripciones=0
+  operador16 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=66 resuscripciones=0
+  operador17 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=57 resuscripciones=0
+  operador18 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=53 resuscripciones=0
+  operador19 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=62 resuscripciones=0
+  operador20 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=66 resuscripciones=0
+  operador21 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=57 resuscripciones=0
+  operador22 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=53 resuscripciones=0
+  operador23 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=62 resuscripciones=0
+  operador24 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=66 resuscripciones=0
+  operador25 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=57 resuscripciones=0
+  operador26 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=53 resuscripciones=0
+  operador27 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=62 resuscripciones=0
+  operador28 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=66 resuscripciones=0
+  operador29 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=57 resuscripciones=0
+  operador30 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=53 resuscripciones=0
+Latencia ms: p50=53 p95=9262 p99=26491 max=30942
+Por operador (notificaciones, p95 ms):
+  operador01: 57, 9262
+  operador02: 53, 15175
+  operador03: 62, 4828
+  operador04: 66, 2612
+  operador05: 57, 9262
+  operador06: 53, 15176
+  operador07: 62, 4828
+  operador08: 66, 2613
+  operador09: 57, 9262
+  operador10: 53, 15176
+  operador11: 62, 4828
+  operador12: 66, 2613
+  operador13: 57, 9262
+  operador14: 53, 15176
+  operador15: 62, 4828
+  operador16: 66, 2613
+  operador17: 57, 9262
+  operador18: 53, 15176
+  operador19: 62, 4829
+  operador20: 66, 2613
+  operador21: 57, 9263
+  operador22: 53, 15178
+  operador23: 62, 4828
+  operador24: 66, 2614
+  operador25: 57, 9263
+  operador26: 53, 15177
+  operador27: 62, 4829
+  operador28: 66, 2614
+  operador29: 57, 9263
+  operador30: 53, 15177

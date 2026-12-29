@@ -1,0 +1,46 @@
+fecha=2026-11-26T17:22:57-05:00
+serie=b-20261126
+etiqueta=b-20261126-r2
+id_corrida=b-20261126-r2-b
+origen=ingB (192.168.113.68)
+destino=ingA (192.168.113.66)
+registro=192.168.113.64 (nucleo) repositorio=192.168.113.65
+duracion_s=600 mover_en_s=120 drenar_s=120 sonda_s=780 umbral_hueco_ms=5000
+version_local=120c19d
+Desplegado 2026-11-26T16:38:15-05:00 desde git archive (HEAD 120c19d) para el Experimento B, sesion 17. Anterior en src_09c40d8.
+Sesion 17: scripts del Experimento B sin commit (serie_b.sh, config_por_host.sh, cronometraje_4a_emision.sh, restablecimiento_4a_por_emision.sql.plantilla, LEEME.md) 2026-11-26T16:59:43-05:00
+--- 205 (192.168.113.65)
+hostname: 205m05
+uptime:  17:22:57 up  1:19,  7 users,  load average: 0.25, 0.40, 0.50
+who:
+usuario   pts/0        2026-11-26 16:57 (10.0.20.106)
+version: 120c19d
+Desplegado 2026-11-26T16:38:15-05:00 desde git archive (HEAD 120c19d) para el Experimento B, sesion 17. Anterior en src_09c40d8.
+Sesion 17: scripts del Experimento B sin commit (serie_b.sh, config_por_host.sh, cronometraje_4a_emision.sh, restablecimiento_4a_por_emision.sql.plantilla, LEEME.md) 2026-11-26T16:59:43-05:00
+desfase_reloj_ms: 0
+--- nucleo (192.168.113.64)
+hostname: 205m04
+uptime:  17:22:57 up  1:19,  2 users,  load average: 0.12, 0.11, 0.09
+who:
+version: 120c19d
+Desplegado 2026-11-26T16:38:15-05:00 desde git archive (HEAD 120c19d) para el Experimento B, sesion 17. Anterior en src_09c40d8.
+Sesion 17: scripts del Experimento B sin commit (serie_b.sh, config_por_host.sh, cronometraje_4a_emision.sh, restablecimiento_4a_por_emision.sql.plantilla, LEEME.md) 2026-11-26T16:59:43-05:00
+desfase_reloj_ms: 52
+--- ingA (192.168.113.66)
+hostname: 205m06
+uptime:  17:22:57 up  1:19,  2 users,  load average: 0.01, 0.01, 0.00
+who:
+version: 120c19d
+Desplegado 2026-11-26T16:38:15-05:00 desde git archive (HEAD 120c19d) para el Experimento B, sesion 17. Anterior en src_09c40d8.
+Sesion 17: scripts del Experimento B sin commit (serie_b.sh, config_por_host.sh, cronometraje_4a_emision.sh, restablecimiento_4a_por_emision.sql.plantilla, LEEME.md) 2026-11-26T16:59:43-05:00
+desfase_reloj_ms: 61
+--- ingB (192.168.113.68)
+hostname: 205m08
+uptime:  17:22:57 up  1:19,  2 users,  load average: 0.00, 0.02, 0.01
+who:
+version: 120c19d
+Desplegado 2026-11-26T16:38:15-05:00 desde git archive (HEAD 120c19d) para el Experimento B, sesion 17. Anterior en src_09c40d8.
+Sesion 17: scripts del Experimento B sin commit (serie_b.sh, config_por_host.sh, cronometraje_4a_emision.sh, restablecimiento_4a_por_emision.sql.plantilla, LEEME.md) 2026-11-26T16:59:43-05:00
+desfase_reloj_ms: 11
+comando_simulador=bash scripts/iniciar_simulador.sh distribuida --Simulador.Modo=replay --Simulador.Semilla=42 --Simulador.Factor=30 --Simulador.DuracionSeg=600 --Simulador.Desde=2025-01-31 --Simulador.Hasta=2025-02-02 --Simulador.Transformadores=todos --Simulador.Terminal=false --Simulador.TerminalesCampo=2 --Simulador.TerminalCadenciaTicks=10 --Simulador.ProbCritico=0.0 --Simulador.EventosProgramados=/home/usuario/ami/eventos_a1_f30_20261119.csv --Dataset.Carpeta=/home/usuario/ami_datos/dataset_anual_completo --Indice.Carpeta=/home/usuario/ami/indice --Fallos.Perdida=0.0 --Fallos.PerderAck=0.0 --Fallos.CorteInicioSeg=0 --Fallos.CorteSeg=0 --Simulador.IdCorrida=b-20261126-r2-b --Simulador.Outbox=outbox --Resultados.Carpeta=resultados/experimentos/b-20261126-r2/simulador 
+comando_sonda=bash scripts/iniciar_sonda.sh --Sonda.IdCorrida=b-20261126-r2-b --Sonda.CarpetaSalida=resultados/experimentos/b-20261126-r2/sonda --Sonda.DuracionSeg=780 --Sonda.Operadores=30 --Cliente.Modo=registro --Registro.Proxy=RegistroServicios:tcp\ -h\ 192.168.113.64\ -p\ 8000 

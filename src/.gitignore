@@ -1,0 +1,20 @@
+build/
+.gradle/
+out/
+.idea/
+.vscode/
+*.iml
+datos-muestra/
+outbox/
+*.log
+# resultados/: lo que escriben las corridas de humo NO se versiona.
+# Solo se versiona lo medido en los experimentos, en resultados/experimentos/.
+resultados/*
+!resultados/experimentos/
+# dependencias del frontend del cliente web (el compilado va en cliente-web/src/main/resources/static)
+node_modules/
+# credenciales: nunca al repositorio
+credencial*.txt
+*.env
+# salida de compilacion de la extension Java de VS Code
+bin/

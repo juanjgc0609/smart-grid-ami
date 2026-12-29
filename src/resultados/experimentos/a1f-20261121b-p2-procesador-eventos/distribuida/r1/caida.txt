@@ -1,0 +1,23 @@
+carpeta=resultados/experimentos/a1f-20261121b-p2-procesador-eventos/distribuida/r1
+servicio=procesador-eventos
+modo=jdbc
+sincronizar=simulador
+matar_en_s=120
+relanzar_tras_s=30
+t_sync_ms=1795298946301
+pid_antes=804647
+puerto=8030
+uptime_s=128
+t_kill_ms=1795299066319
+t_muerto_ms=1795299066429
+log_antes_caida=logs/procesador-eventos.antes-caida.log
+t_primer_intento_ms=1795299096451
+intentos_relanzar=1
+motivo_fallos=(ninguno)
+t_relanzar_ms=1795299096456
+t_escuchando_ms=1795299096912
+pid_nuevo=806076
+escuchando_menos_kill_ms=30593
+puerto_nuevo=8030
+estado_recuperado=(no aparece)
+CAIDA_OK

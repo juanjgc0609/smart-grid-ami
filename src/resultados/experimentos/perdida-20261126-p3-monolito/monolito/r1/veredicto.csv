@@ -1,0 +1,2 @@
+etiqueta,destino,id_corrida,criticas_emitidas,criticas_confirmadas,criticas_sin_confirmar,criticas_invalidas,criticas_reintentos,criticas_registradas_distintas,duplicados,faltantes,aceptados_simulador,lecturas_bd,validez,cumple_e2,motivo
+perdida-20261126-p3-monolito,monolito,perdida-20261126-p3-monolito-monolito-r1,100,72,28,0,0,72,0,28,303446,303446,VALIDA,NO_CUMPLE_E2,faltantes=28 duplicados=0;

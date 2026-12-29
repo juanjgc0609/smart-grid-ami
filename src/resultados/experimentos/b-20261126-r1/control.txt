@@ -1,0 +1,9 @@
+pid_simulador_lanzado=42232
+pid_simulador_constante=si
+pid_simulador_inicio=42232
+pid_simulador_despues_del_movimiento=42232
+clientes_sin_cambios=si
+estado_nucleo: VIVO acceso.pid VIVO cola.pid VIVO estado-red.pid VIVO procesador-eventos.pid VIVO registro.pid 
+estado_205: VIVO repositorio.pid 
+estado_ingB: VIVO ingesta.pid 
+servicios_vivos_hasta_parada=si

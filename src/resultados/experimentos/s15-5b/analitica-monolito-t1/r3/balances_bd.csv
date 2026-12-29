@@ -1,0 +1,2 @@
+id_corrida,implementacion,trabajadores,inicio,fin,duracion_ms,cpu_ms_total,mem_pico_mb,carga_maquina,parametros,tareas_reasignadas,filas_sin_cuadrar
+monolito-1794876341184-1,secuencial,1,2026-11-17 00:45:41.187,2026-11-17 00:45:57.494,16307,16820,306,1.37,"meses 1-3, transformadores todos, metodoEnergia ULTIMA_MENOS_ULTIMA_MES_ANTERIOR, toleranciaKwh 1.0",0,0

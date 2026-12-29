@@ -1,0 +1,13 @@
+-- Escenario A2c: lecturas persistidas durante la ventana de la analitica anual y su latencia de persistencia.
+-- PLANTILLA: scripts/serie_a2c.sh sustituye __ID_CORRIDA__, __DESDE_MS__ y __HASTA_MS__ (validados con regex) y
+-- ejecuta el resultado con ConsultaSqlMain. No es un .sql: no se ejecuta directamente.
+-- Ventana = [__DESDE_MS__, __HASTA_MS__] en epoch ms, aplicada a ts_persistido (ambos bigint en epoch ms).
+-- Latencia de persistencia = ts_persistido - ts_emision, solo con ts_emision > 0 (0 = sin marca valida del simulador).
+-- lecturas_ventana cuenta todas las lecturas persistidas en la ventana (con o sin marca de emision).
+SELECT count(*) AS lecturas_ventana,
+       round(count(*) / ((__HASTA_MS__ - __DESDE_MS__) / 1000.0), 3) AS lecturas_ventana_por_s,
+       percentile_cont(0.95) WITHIN GROUP (ORDER BY ts_persistido - ts_emision) FILTER (WHERE ts_emision > 0) AS persist_p95_ventana_ms,
+       percentile_cont(0.99) WITHIN GROUP (ORDER BY ts_persistido - ts_emision) FILTER (WHERE ts_emision > 0) AS persist_p99_ventana_ms
+FROM telemetria.lectura
+WHERE id_corrida = '__ID_CORRIDA__'
+  AND ts_persistido BETWEEN __DESDE_MS__ AND __HASTA_MS__

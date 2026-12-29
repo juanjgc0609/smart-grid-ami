@@ -1,0 +1,15 @@
+carpeta=resultados/experimentos/a2d-20261121-inicio-p1/analitica-distribuida-t4/r1
+servicio=analitica-trabajador-2
+modo=jdbc
+sincronizar=arranque
+matar_en_s=12
+relanzar_tras_s=(no)
+t_sync_ms=1795272433108
+pid_antes=598613
+puerto=10071
+uptime_s=14
+t_kill_ms=1795272445148
+t_muerto_ms=1795272445257
+log_antes_caida=logs/analitica-trabajador-2.antes-caida.log
+relanzado=no
+CAIDA_OK

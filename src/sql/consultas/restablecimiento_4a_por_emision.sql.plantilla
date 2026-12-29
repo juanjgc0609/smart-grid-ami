@@ -1,0 +1,31 @@
+-- Experimento B (escenario 4a): restablecimiento medido por la hora de EMISION de las lecturas, no por huecos.
+-- PLANTILLA: scripts/cronometraje_4a_emision.sh sustituye __ID_CORRIDA__, __CERO_MS__ y __MUERTE_MS__ (validados)
+-- y ejecuta el resultado con ConsultaSqlMain. No es un .sql: no se ejecuta directamente.
+-- Unidades (sql/01_esquema.sql): telemetria.lectura.ts_emision y ts_persistido son bigint en epoch ms
+-- (el simulador marca la emision; la base marca la persistencia con clock_timestamp()). No hay conversion: los
+-- instantes __CERO_MS__ (inicio de la parada de la ingesta de origen) y __MUERTE_MS__ (origen ya detenido) tambien son epoch ms.
+-- Definiciones:
+--   restablecimiento_emision_ms = min(ts_persistido) de las lecturas emitidas desde __MUERTE_MS__ (las que solo la
+--                                 ingesta nueva puede haber recibido) menos __CERO_MS__.
+--   fin_drenaje_viejo_ms        = max(ts_persistido) de las lecturas emitidas antes de __CERO_MS__ (lo que aun
+--                                 drenaban la cola y el procesador) menos __CERO_MS__.
+-- Los conteos permiten ver cuantas lecturas cayeron antes del cero, en la ventana de parada y despues.
+WITH base AS (
+    SELECT ts_emision, ts_persistido
+    FROM telemetria.lectura
+    WHERE id_corrida = '__ID_CORRIDA__'
+      AND ts_emision IS NOT NULL
+      AND ts_emision > 0
+      AND ts_persistido IS NOT NULL
+)
+SELECT '__ID_CORRIDA__' AS id_corrida,
+       __CERO_MS__ AS instante_cero_ms,
+       __MUERTE_MS__ AS t_muerte_ms,
+       min(ts_persistido) FILTER (WHERE ts_emision >= __MUERTE_MS__) AS ts_primera_persistida_emitida_tras_muerte,
+       max(ts_persistido) FILTER (WHERE ts_emision < __CERO_MS__) AS ts_ultima_persistida_emitida_antes_cero,
+       min(ts_persistido) FILTER (WHERE ts_emision >= __MUERTE_MS__) - __CERO_MS__ AS restablecimiento_emision_ms,
+       max(ts_persistido) FILTER (WHERE ts_emision < __CERO_MS__) - __CERO_MS__ AS fin_drenaje_viejo_ms,
+       count(*) FILTER (WHERE ts_emision < __CERO_MS__) AS lecturas_antes,
+       count(*) FILTER (WHERE ts_emision >= __CERO_MS__ AND ts_emision < __MUERTE_MS__) AS lecturas_en_parada,
+       count(*) FILTER (WHERE ts_emision >= __MUERTE_MS__) AS lecturas_despues
+FROM base

@@ -1,0 +1,12 @@
+plugins {
+    id 'application'
+}
+
+dependencies {
+    implementation project(':comun')
+    // JUnit 5 lo declara el build.gradle raiz para todos los subproyectos (misma version que :comun)
+}
+
+application {
+    mainClass = 'ami.simulador.SimuladorMain'
+}

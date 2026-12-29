@@ -1,0 +1,40 @@
+-- Escenario 4a: restablecimiento medido desde el instante cero (hora de la parada de la ingesta, epoch ms).
+-- PLANTILLA: scripts/cronometraje_4a.sh sustituye __ID_CORRIDA__, __CERO_MS__ y __UMBRAL_MS__ (validados) y
+-- ejecuta el resultado con ConsultaSqlMain. No es un .sql: no se ejecuta directamente.
+-- telemetria.lectura no dice que instancia de ingesta persistio cada fila. Si la instancia vieja alcanza a
+-- persistir un lote despues de "salir", la primera fila tras el cero subestimaria el restablecimiento. Por eso
+-- se buscan los huecos entre filas consecutivas posteriores al cero (lag): el restablecimiento es el fin del
+-- primer hueco >= __UMBRAL_MS__ ms (la nueva instancia arranca tras un silencio); si no hay hueco, la primera fila.
+-- El umbral debe ser mayor que el intervalo normal entre lotes persistidos.
+WITH posteriores AS (
+    SELECT ts_persistido,
+           lag(ts_persistido) OVER (ORDER BY ts_persistido) AS ts_anterior
+    FROM telemetria.lectura
+    WHERE id_corrida = '__ID_CORRIDA__'
+      AND ts_persistido > __CERO_MS__
+),
+huecos AS (
+    SELECT ts_persistido AS ts_fin_hueco,
+           ts_persistido - ts_anterior AS hueco_ms
+    FROM posteriores
+    WHERE ts_anterior IS NOT NULL
+),
+resumen AS (
+    SELECT (SELECT min(ts_persistido) FROM posteriores) AS ts_primera_tras_cero,
+           (SELECT min(ts_fin_hueco) FROM huecos WHERE hueco_ms >= __UMBRAL_MS__) AS ts_fin_primer_hueco,
+           (SELECT max(hueco_ms) FROM huecos) AS hueco_max_ms,
+           (SELECT ts_fin_hueco FROM huecos ORDER BY hueco_ms DESC, ts_fin_hueco LIMIT 1) AS ts_fin_hueco_max,
+           (SELECT count(*) FROM posteriores) AS lecturas_tras_cero
+)
+SELECT '__ID_CORRIDA__' AS id_corrida,
+       __CERO_MS__ AS instante_cero_ms,
+       __UMBRAL_MS__ AS umbral_hueco_ms,
+       ts_primera_tras_cero,
+       ts_fin_primer_hueco,
+       hueco_max_ms,
+       ts_fin_hueco_max,
+       coalesce(ts_fin_primer_hueco, ts_primera_tras_cero) - __CERO_MS__ AS restablecimiento_ms,
+       round((coalesce(ts_fin_primer_hueco, ts_primera_tras_cero) - __CERO_MS__) / 1000.0, 3) AS restablecimiento_s,
+       ts_primera_tras_cero - __CERO_MS__ AS primera_fila_ms,
+       lecturas_tras_cero
+FROM resumen

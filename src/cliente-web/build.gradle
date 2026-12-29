@@ -1,0 +1,36 @@
+// Cliente web del operador (despliegue web, fuera de los requisitos minimos): backend Spring Boot que actua de
+// pasarela (Backend for Frontend) entre el navegador y la arquitectura por ICE, y frontend React ya compilado en
+// src/main/resources/static (fuentes en frontend/). Reutiliza el modelo y la capa de red de cliente-operador:
+// el navegador es otra Vista del mismo MVC; el servidor web es el que se suscribe como Observer por ICE.
+plugins {
+    id 'org.springframework.boot' version '3.5.11'
+    id 'io.spring.dependency-management' version '1.1.7'
+}
+
+dependencies {
+    implementation project(':cliente-operador')   // ModeloRed, ConexionServicios, VigilanteSuscripcion, ResumenMes
+    implementation project(':comun')              // contrato Slice e ICE
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+}
+
+springBoot {
+    mainClass = 'ami.web.AplicacionWeb'
+}
+
+// El jar ejecutable se llama siempre cliente-web.jar (lo usa scripts/iniciar_web.sh)
+bootJar {
+    archiveFileName = 'cliente-web.jar'
+}
+jar {
+    enabled = false
+}
+
+// Opcional: recompila el frontend (requiere Node 18+). Sin esta tarea se usa la copia compilada que esta en el repo.
+tasks.register('construirFrontend', Exec) {
+    group = 'build'
+    description = 'npm ci && npm run build en frontend/ (deja el resultado en src/main/resources/static)'
+    workingDir = file('frontend')
+    def npm = System.getProperty('os.name').toLowerCase().contains('windows') ? 'npm.cmd' : 'npm'
+    commandLine npm, 'run', 'build'
+}

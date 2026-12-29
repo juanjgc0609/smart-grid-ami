@@ -1,0 +1,38 @@
+// Cliente del operador (MVC + callbacks ICE) y sonda de latencia (experimento de los 30 operadores)
+plugins {
+    id 'application'
+}
+
+dependencies {
+    implementation project(':comun')   // trae el contrato Slice generado y ICE (api)
+}
+
+application {
+    mainClass = 'ami.cliente.ClienteMain'
+    applicationName = 'cliente-operador'
+}
+
+// Segundo script de arranque en el mismo paquete: bin/sonda-latencia
+tasks.register('sondaScripts', CreateStartScripts) {
+    mainClass = 'ami.cliente.sonda.SondaLatencia'
+    applicationName = 'sonda-latencia'
+    outputDir = layout.buildDirectory.dir('sondaScripts').get().asFile
+    classpath = tasks.startScripts.classpath
+}
+// Tercer script de arranque: bin/lanzador-analitica (analitica anual por linea de comandos, demo y experimentos)
+tasks.register('lanzadorScripts', CreateStartScripts) {
+    mainClass = 'ami.cliente.LanzadorAnalitica'
+    applicationName = 'lanzador-analitica'
+    outputDir = layout.buildDirectory.dir('lanzadorScripts').get().asFile
+    classpath = tasks.startScripts.classpath
+}
+distributions {
+    main {
+        contents {
+            into('bin') {
+                from(tasks.sondaScripts)
+                from(tasks.lanzadorScripts)
+            }
+        }
+    }
+}

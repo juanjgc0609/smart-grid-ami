@@ -1,0 +1,11 @@
+Columnas comparadas: energia_inyectada_kwh, energia_medidores_kwh, perdidas_kwh, clasificacion
+Filas en a: 960 (resultados/experimentos/s15-5a/analitica-distribuida-t4/r1/balances_bd_balance_transformador.csv)
+Filas en b: 960 (resultados/experimentos/a2d-20261121-mitad-p2/analitica-distribuida-t4/r1/balances_bd_balance_transformador.csv)
+Filas solo en a: 0
+Filas solo en b: 0
+Filas con clasificacion distinta: 0
+Diferencia absoluta maxima de energia_inyectada_kwh: 0
+Diferencia absoluta maxima de energia_medidores_kwh: 0
+Diferencia absoluta maxima de perdidas_kwh: 0
+Tolerancia (kWh): 0.000001
+IGUALES

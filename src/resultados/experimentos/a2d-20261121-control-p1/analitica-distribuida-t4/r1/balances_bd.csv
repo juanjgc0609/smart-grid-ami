@@ -1,0 +1,2 @@
+id_corrida,implementacion,trabajadores,inicio,fin,duracion_ms,cpu_ms_total,mem_pico_mb,carga_maquina,parametros,tareas_reasignadas,filas_sin_cuadrar
+distribuida-1795271991300-1,distribuida,4,2026-11-21 14:39:51.303,2026-11-21 14:46:56.865,425562,155091,31,8.83,"meses 1-12, metodoEnergia ULTIMA_MENOS_ULTIMA_MES_ANTERIOR, mesesPorTarea 12, toleranciaKwh 1.0",0,0

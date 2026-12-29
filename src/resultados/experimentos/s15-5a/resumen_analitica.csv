@@ -1,0 +1,13 @@
+serie,repeticion,estado,fecha,etiqueta,idCorrida,implementacion,trabajadores,mesDesde,mesHasta,paredMs,duracionServicioMs,transformadores,filasTransformador,filasCircuito,tareasReasignadas,filasSinCuadrar,cpuMsTotal,memPicoMb
+analitica-distribuida-t1,r1,ok,2026-11-17T01:22:16.357975095Z,s15-5a-analitica-distribuida-t1-r1,distribuida-1794878148508-1,distribuida,1,1,12,387833,387590,80,960,48,0,0,154737,31
+analitica-distribuida-t1,r2,ok,2026-11-17T01:29:01.755583267Z,s15-5a-analitica-distribuida-t1-r2,distribuida-1794878553372-1,distribuida,1,1,12,388368,388158,80,960,48,0,0,154271,31
+analitica-distribuida-t1,r3,ok,2026-11-17T01:35:41.575487878Z,s15-5a-analitica-distribuida-t1-r3,distribuida-1794878958304-1,distribuida,1,1,12,383254,383071,80,960,48,0,0,153590,31
+analitica-distribuida-t2,r1,ok,2026-11-17T01:42:52.672996437Z,s15-5a-analitica-distribuida-t2-r1,distribuida-1794879359020-1,distribuida,2,1,12,413622,413353,80,960,48,0,0,163020,31
+analitica-distribuida-t2,r2,ok,2026-11-17T01:50:06.855646038Z,s15-5a-analitica-distribuida-t2-r2,distribuida-1794879790343-1,distribuida,2,1,12,416208,415869,80,960,48,0,0,162580,31
+analitica-distribuida-t2,r3,ok,2026-11-17T01:57:18.306807686Z,s15-5a-analitica-distribuida-t2-r3,distribuida-1794880224856-1,distribuida,2,1,12,413431,413144,80,960,48,0,0,162501,31
+analitica-distribuida-t4,r1,ok,2026-11-17T02:04:38.871196899Z,s15-5a-analitica-distribuida-t4-r1,distribuida-1794880657551-1,distribuida,4,1,12,421254,420718,80,960,48,0,0,154205,31
+analitica-distribuida-t4,r2,ok,2026-11-17T02:12:05.366274344Z,s15-5a-analitica-distribuida-t4-r2,distribuida-1794881099656-1,distribuida,4,1,12,425664,425237,80,960,48,0,0,155727,31
+analitica-distribuida-t4,r3,ok,2026-11-17T02:19:27.555245507Z,s15-5a-analitica-distribuida-t4-r3,distribuida-1794881545739-1,distribuida,4,1,12,421788,421506,80,960,48,0,0,155066,31
+analitica-monolito-t1,r1,ok,2026-11-17T01:02:35.236529522Z,s15-5a-analitica-monolito-t1-r1,monolito-1794876966183-1,secuencial,1,1,12,389013,388813,80,960,48,0,0,155850,307
+analitica-monolito-t1,r2,ok,2026-11-17T01:09:04.659136341Z,s15-5a-analitica-monolito-t1-r2,monolito-1794877357443-1,secuencial,1,1,12,387188,387001,80,960,48,0,0,156570,307
+analitica-monolito-t1,r3,ok,2026-11-17T01:15:33.726179700Z,s15-5a-analitica-monolito-t1-r3,monolito-1794877746897-1,secuencial,1,1,12,386794,386601,80,960,48,0,0,156590,307

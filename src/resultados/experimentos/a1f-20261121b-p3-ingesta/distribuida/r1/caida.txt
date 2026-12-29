@@ -1,0 +1,23 @@
+carpeta=resultados/experimentos/a1f-20261121b-p3-ingesta/distribuida/r1
+servicio=ingesta
+modo=jdbc
+sincronizar=simulador
+matar_en_s=120
+relanzar_tras_s=30
+t_sync_ms=1795301670480
+pid_antes=825854
+puerto=8010
+uptime_s=128
+t_kill_ms=1795301790485
+t_muerto_ms=1795301790592
+log_antes_caida=logs/ingesta.antes-caida.log
+t_primer_intento_ms=1795301820615
+intentos_relanzar=1
+motivo_fallos=(ninguno)
+t_relanzar_ms=1795301820620
+t_escuchando_ms=1795301821065
+pid_nuevo=827335
+escuchando_menos_kill_ms=30580
+puerto_nuevo=8010
+estado_recuperado=(no aparece)
+CAIDA_OK

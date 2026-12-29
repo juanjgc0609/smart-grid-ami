@@ -1,0 +1,120 @@
+registro vivo: PID 730682, puerto 10000
+repositorio vivo: PID 730722, puerto 10080
+cola vivo: PID 730780, puerto 10020
+estado-red vivo: PID 730833, puerto 10040
+analitica-maestro vivo: PID 730874, puerto 10060
+acceso vivo: PID 730929, puerto 10150
+procesador-eventos vivo: PID 730982, puerto 10030
+ingesta vivo: PID 731028, puerto 10010
+analitica-trabajador-1 vivo: PID 731071, puerto 10070
+Arranque completado. Consulte scripts/estado_distribuida.sh
+cola pid=730780 cmd=java -classpath /home/usuario/ami/src/arquitectura-distribuida/cola/bu
+== antes del kill
+LISTEN    0      511         [::ffff:127.0.0.1]:10020                       *:*     users:(("java",pid=730780,fd=11))   
+ESTAB     0      0           [::ffff:127.0.0.1]:10020      [::ffff:127.0.0.1]:19246 users:(("java",pid=730780,fd=15))   
+ESTAB     0      0           [::ffff:127.0.0.1]:19246      [::ffff:127.0.0.1]:10020 users:(("java",pid=730982,fd=16))   
+== t=1007ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=2032ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=3057ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=4112ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=5134ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=6187ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=7236ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=8261ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=9286ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=10311ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=11335ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=12360ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=13384ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=14438ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=15462ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=16487ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=17513ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=18538ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=19563ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=20618ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=21643ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=22665ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=23685ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=24708ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=25729ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=26755ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=27780ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=28802ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=29855ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=30880ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=31904ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=32930ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=33985ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=35011ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=36036ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=37061ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=38086ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=39111ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=40134ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=41157ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=42183ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=43208ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=44233ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=45257ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== t=46283ms
+TIME-WAIT [::ffff:127.0.0.1]:10020 [::ffff:127.0.0.1]:19246 
+== reintentos
+cola vivo: PID 731755, puerto 10020
+Arranque completado. Consulte scripts/estado_distribuida.sh
+BIND_OK intento=1 t=46516ms
+analitica-trabajador-1 detenido con salir
+ingesta detenido con salir
+procesador-eventos detenido con salir
+acceso detenido con salir
+analitica-maestro detenido con salir
+estado-red detenido con salir
+cola detenido con salir
+repositorio detenido con salir
+registro detenido con salir
+Distribuida detenida
+FIN

@@ -1,0 +1,129 @@
+Resumen de la sonda (corrida a1f-20261121b-p1-estado-red-distribuida-r1)
+Operadores: 30, duracion: 780 s
+Cliente.VigilanciaSeg: 2 (0 = sin vigilancia)
+Notificaciones recibidas (una por cambio): 1544, descartadas por tope: 0
+Notificaciones de zona NO asignada al operador: 0
+Observadores suscritos: 30
+  operador01 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=50 resuscripciones=1
+  operador02 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=45 resuscripciones=1
+  operador03 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=54 resuscripciones=1
+  operador04 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=58 resuscripciones=1
+  operador05 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=50 resuscripciones=1
+  operador06 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=45 resuscripciones=1
+  operador07 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=54 resuscripciones=1
+  operador08 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=58 resuscripciones=1
+  operador09 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=50 resuscripciones=1
+  operador10 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=45 resuscripciones=1
+  operador11 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=54 resuscripciones=1
+  operador12 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=58 resuscripciones=1
+  operador13 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=50 resuscripciones=1
+  operador14 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=45 resuscripciones=1
+  operador15 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=54 resuscripciones=1
+  operador16 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=58 resuscripciones=1
+  operador17 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=50 resuscripciones=1
+  operador18 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=45 resuscripciones=1
+  operador19 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=54 resuscripciones=1
+  operador20 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=58 resuscripciones=1
+  operador21 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=50 resuscripciones=1
+  operador22 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=45 resuscripciones=1
+  operador23 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=54 resuscripciones=1
+  operador24 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=58 resuscripciones=1
+  operador25 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=50 resuscripciones=1
+  operador26 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=45 resuscripciones=1
+  operador27 zonas=[Comuna 3 (San Antonio / El Peñón)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=54 resuscripciones=1
+  operador28 zonas=[Comuna 8 (Industrial / Salomia)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=58 resuscripciones=1
+  operador29 zonas=[Comuna 2 (Granada / Santa Mónica)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=50 resuscripciones=1
+  operador30 zonas=[Comuna 22 (Ciudad Jardín / Pance)] fotos=1 (20 transformadores, 0 ya criticos en la foto) cambios_recibidos=45 resuscripciones=1
+AVISO: hubo perdida o re-suscripcion durante la medicion (puede haber notificaciones perdidas):
+  1795293629933 operador01 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293629962 operador02 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293629969 operador03 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293629977 operador04 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293629983 operador05 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293629990 operador06 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293629997 operador07 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630003 operador08 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630009 operador09 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630014 operador10 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630018 operador11 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630023 operador12 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630027 operador13 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630031 operador14 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630035 operador15 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630040 operador16 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630044 operador17 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630048 operador18 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630052 operador19 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630056 operador20 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630060 operador21 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630065 operador22 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630068 operador23 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630072 operador24 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630076 operador25 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630079 operador26 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630083 operador27 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630087 operador28 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630091 operador29 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293630095 operador30 PERDIDA: No se pudo restablecer la suscripcion: estado de red no disponible
+  1795293659707 operador01 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659715 operador02 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659722 operador03 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659726 operador04 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659729 operador05 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659733 operador06 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659735 operador07 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659737 operador08 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659740 operador09 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659742 operador10 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659744 operador11 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659745 operador12 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659747 operador13 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659748 operador14 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659750 operador15 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659753 operador16 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659754 operador17 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659756 operador18 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659757 operador19 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659758 operador20 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659759 operador21 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659760 operador22 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659761 operador23 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659763 operador24 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659764 operador25 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659765 operador26 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659766 operador27 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659767 operador28 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659769 operador29 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+  1795293659770 operador30 RECONEXION: Reconectado: suscripcion restablecida (20 transformadores).
+Latencia ms: p50=41 p95=131 p99=661 max=976
+Por operador (notificaciones, p95 ms):
+  operador01: 50, 167
+  operador02: 45, 126
+  operador03: 54, 130
+  operador04: 58, 135
+  operador05: 50, 167
+  operador06: 45, 126
+  operador07: 54, 130
+  operador08: 58, 135
+  operador09: 50, 167
+  operador10: 45, 126
+  operador11: 54, 131
+  operador12: 58, 136
+  operador13: 50, 167
+  operador14: 45, 126
+  operador15: 54, 130
+  operador16: 58, 136
+  operador17: 50, 169
+  operador18: 45, 127
+  operador19: 54, 131
+  operador20: 58, 136
+  operador21: 50, 168
+  operador22: 45, 127
+  operador23: 54, 131
+  operador24: 58, 136
+  operador25: 50, 168
+  operador26: 45, 127
+  operador27: 54, 132
+  operador28: 58, 137
+  operador29: 50, 169
+  operador30: 45, 127

@@ -1,0 +1,16 @@
+rootProject.name = 'smartgrid-ami'
+
+include 'comun', 'simulador-ami', 'monolito-base', 'cliente-operador', 'consumidor-externo'
+
+// Cliente web del operador (Spring Boot + React). Se omite con -PsinWeb solo en una
+// maquina sin acceso a Maven Central: ./gradlew -PsinWeb build installDist
+if (!providers.gradleProperty('sinWeb').isPresent()) {
+    include 'cliente-web'
+}
+
+// Arquitectura distribuida: un subproyecto por proceso desplegable
+def distribuida = ['registro', 'ingesta', 'cola', 'procesador-eventos', 'estado-red',
+                   'acceso', 'analitica-maestro', 'analitica-trabajador', 'repositorio']
+distribuida.each { nombre ->
+    include ":arquitectura-distribuida:${nombre}"
+}

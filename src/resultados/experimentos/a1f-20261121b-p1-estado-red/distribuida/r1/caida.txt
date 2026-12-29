@@ -1,0 +1,23 @@
+carpeta=resultados/experimentos/a1f-20261121b-p1-estado-red/distribuida/r1
+servicio=estado-red
+modo=jdbc
+sincronizar=simulador
+matar_en_s=120
+relanzar_tras_s=30
+t_sync_ms=1795293508240
+pid_antes=761620
+puerto=8040
+uptime_s=130
+t_kill_ms=1795293628258
+t_muerto_ms=1795293628368
+log_antes_caida=logs/estado-red.antes-caida.log
+t_primer_intento_ms=1795293658391
+intentos_relanzar=1
+motivo_fallos=(ninguno)
+t_relanzar_ms=1795293658396
+t_escuchando_ms=1795293658832
+pid_nuevo=763361
+escuchando_menos_kill_ms=30574
+puerto_nuevo=8040
+estado_recuperado=[estado-red] estado recuperado: 60 transformadores
+CAIDA_OK

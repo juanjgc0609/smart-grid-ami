@@ -1,0 +1,26 @@
+// Consumidor externo (R14): cliente de un tercero. NO depende de :comun.
+// Solo comparte el contrato Slice (ami.ice): lo compila por su cuenta y usa ICE. Eso demuestra que al tercero
+// le basta el contrato publicado y la direccion del Proxy de proteccion.
+plugins {
+    id 'application'
+    id 'com.zeroc.gradle.ice-builder.slice'
+}
+
+slice {
+    // Igual que :comun: si ICE_HOME esta definida se usa; si no, slice2java debe estar en el PATH
+    if (System.getenv('ICE_HOME')) {
+        iceHome = System.getenv('ICE_HOME')
+    }
+    java {
+        files = [file('../comun/src/main/slice/ami.ice')]
+    }
+}
+
+dependencies {
+    implementation 'com.zeroc:ice:3.7.9'
+}
+
+application {
+    mainClass = 'ami.externo.ConsumidorExterno'
+    applicationName = 'consumidor-externo'
+}

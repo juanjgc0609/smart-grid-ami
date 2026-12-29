@@ -1,0 +1,12 @@
+caso=mitad
+trabajadores=4
+filasTransformador=960
+filasCircuito=48
+tareasReasignadas=1
+filasSinCuadrar=0
+trabajadoresOmitidos=0
+comparacion_control_circuito.txt: IGUALES
+comparacion_control_transformador.txt: IGUALES
+comparacion_referencia_circuito.txt: IGUALES
+comparacion_referencia_transformador.txt: IGUALES
+VALIDA

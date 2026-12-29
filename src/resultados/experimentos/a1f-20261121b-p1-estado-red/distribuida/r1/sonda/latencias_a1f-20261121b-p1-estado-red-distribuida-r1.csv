@@ -1,0 +1,1545 @@
+operador,zona,transformerId,estado,tsEmisionOrigen,tsRecibido,latenciaMs
+operador13,Comuna 2 (Granada / Santa Mónica),T-103,Alerta,1795293536062,1795293536145,83
+operador01,Comuna 2 (Granada / Santa Mónica),T-103,Alerta,1795293536062,1795293536145,83
+operador09,Comuna 2 (Granada / Santa Mónica),T-103,Alerta,1795293536062,1795293536145,83
+operador05,Comuna 2 (Granada / Santa Mónica),T-103,Alerta,1795293536062,1795293536145,83
+operador29,Comuna 2 (Granada / Santa Mónica),T-103,Alerta,1795293536062,1795293536146,84
+operador21,Comuna 2 (Granada / Santa Mónica),T-103,Alerta,1795293536062,1795293536146,84
+operador25,Comuna 2 (Granada / Santa Mónica),T-103,Alerta,1795293536062,1795293536146,84
+operador17,Comuna 2 (Granada / Santa Mónica),T-103,Alerta,1795293536062,1795293536146,84
+operador01,Comuna 2 (Granada / Santa Mónica),T-101,Critico,1795293538055,1795293538147,92
+operador05,Comuna 2 (Granada / Santa Mónica),T-101,Critico,1795293538055,1795293538147,92
+operador13,Comuna 2 (Granada / Santa Mónica),T-101,Critico,1795293538055,1795293538147,92
+operador09,Comuna 2 (Granada / Santa Mónica),T-101,Critico,1795293538055,1795293538147,92
+operador17,Comuna 2 (Granada / Santa Mónica),T-101,Critico,1795293538055,1795293538147,92
+operador21,Comuna 2 (Granada / Santa Mónica),T-101,Critico,1795293538055,1795293538147,92
+operador29,Comuna 2 (Granada / Santa Mónica),T-101,Critico,1795293538055,1795293538147,92
+operador25,Comuna 2 (Granada / Santa Mónica),T-101,Critico,1795293538055,1795293538149,94
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-201,Critico,1795293540289,1795293540354,65
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-201,Critico,1795293540289,1795293540354,65
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-201,Critico,1795293540289,1795293540354,65
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-201,Critico,1795293540289,1795293540355,66
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-201,Critico,1795293540289,1795293540355,66
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-201,Critico,1795293540289,1795293540356,67
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-201,Critico,1795293540289,1795293540356,67
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-201,Critico,1795293540289,1795293540356,67
+operador11,Comuna 3 (San Antonio / El Peñón),T-301,Critico,1795293542538,1795293542607,69
+operador07,Comuna 3 (San Antonio / El Peñón),T-301,Critico,1795293542538,1795293542607,69
+operador03,Comuna 3 (San Antonio / El Peñón),T-301,Critico,1795293542538,1795293542608,70
+operador15,Comuna 3 (San Antonio / El Peñón),T-301,Critico,1795293542538,1795293542608,70
+operador27,Comuna 3 (San Antonio / El Peñón),T-301,Critico,1795293542538,1795293542609,71
+operador23,Comuna 3 (San Antonio / El Peñón),T-301,Critico,1795293542538,1795293542609,71
+operador19,Comuna 3 (San Antonio / El Peñón),T-301,Critico,1795293542538,1795293542610,72
+operador04,Comuna 8 (Industrial / Salomia),T-401,Critico,1795293544790,1795293544869,79
+operador12,Comuna 8 (Industrial / Salomia),T-401,Critico,1795293544790,1795293544870,80
+operador16,Comuna 8 (Industrial / Salomia),T-401,Critico,1795293544790,1795293544870,80
+operador08,Comuna 8 (Industrial / Salomia),T-401,Critico,1795293544790,1795293544870,80
+operador20,Comuna 8 (Industrial / Salomia),T-401,Critico,1795293544790,1795293544871,81
+operador28,Comuna 8 (Industrial / Salomia),T-401,Critico,1795293544790,1795293544871,81
+operador24,Comuna 8 (Industrial / Salomia),T-401,Critico,1795293544790,1795293544872,82
+operador05,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293546062,1795293546097,35
+operador13,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293546062,1795293546097,35
+operador09,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293546062,1795293546097,35
+operador01,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293546062,1795293546098,36
+operador21,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293546062,1795293546099,37
+operador17,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293546062,1795293546099,37
+operador25,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293546062,1795293546100,38
+operador29,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293546062,1795293546100,38
+operador05,Comuna 2 (Granada / Santa Mónica),T-102,Critico,1795293546052,1795293546113,61
+operador01,Comuna 2 (Granada / Santa Mónica),T-102,Critico,1795293546052,1795293546113,61
+operador09,Comuna 2 (Granada / Santa Mónica),T-102,Critico,1795293546052,1795293546113,61
+operador13,Comuna 2 (Granada / Santa Mónica),T-102,Critico,1795293546052,1795293546114,62
+operador21,Comuna 2 (Granada / Santa Mónica),T-102,Critico,1795293546052,1795293546115,63
+operador17,Comuna 2 (Granada / Santa Mónica),T-102,Critico,1795293546052,1795293546115,63
+operador25,Comuna 2 (Granada / Santa Mónica),T-102,Critico,1795293546052,1795293546115,63
+operador29,Comuna 2 (Granada / Santa Mónica),T-102,Critico,1795293546052,1795293546115,63
+operador09,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293548036,1795293548056,20
+operador13,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293548036,1795293548056,20
+operador05,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293548036,1795293548056,20
+operador01,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293548036,1795293548056,20
+operador25,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293548036,1795293548056,20
+operador29,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293548036,1795293548056,20
+operador21,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293548036,1795293548056,20
+operador17,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293548036,1795293548057,21
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-202,Critico,1795293548299,1795293548367,68
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-202,Critico,1795293548299,1795293548368,69
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-202,Critico,1795293548299,1795293548368,69
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-202,Critico,1795293548299,1795293548368,69
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-202,Critico,1795293548299,1795293548369,70
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-202,Critico,1795293548299,1795293548369,70
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-202,Critico,1795293548299,1795293548370,71
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-202,Critico,1795293548299,1795293548370,71
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293550287,1795293550304,17
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293550287,1795293550304,17
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293550287,1795293550304,17
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293550287,1795293550305,18
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293550287,1795293550306,19
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293550287,1795293550306,19
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293550287,1795293550306,19
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293550287,1795293550306,19
+operador03,Comuna 3 (San Antonio / El Peñón),T-302,Critico,1795293550550,1795293550613,63
+operador07,Comuna 3 (San Antonio / El Peñón),T-302,Critico,1795293550550,1795293550613,63
+operador11,Comuna 3 (San Antonio / El Peñón),T-302,Critico,1795293550550,1795293550614,64
+operador15,Comuna 3 (San Antonio / El Peñón),T-302,Critico,1795293550550,1795293550614,64
+operador23,Comuna 3 (San Antonio / El Peñón),T-302,Critico,1795293550550,1795293550615,65
+operador19,Comuna 3 (San Antonio / El Peñón),T-302,Critico,1795293550550,1795293550615,65
+operador27,Comuna 3 (San Antonio / El Peñón),T-302,Critico,1795293550550,1795293550615,65
+operador03,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293552537,1795293552558,21
+operador07,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293552537,1795293552558,21
+operador15,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293552537,1795293552558,21
+operador11,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293552537,1795293552559,22
+operador23,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293552537,1795293552559,22
+operador19,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293552537,1795293552560,23
+operador27,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293552537,1795293552560,23
+operador04,Comuna 8 (Industrial / Salomia),T-402,Critico,1795293552799,1795293552850,51
+operador08,Comuna 8 (Industrial / Salomia),T-402,Critico,1795293552799,1795293552850,51
+operador16,Comuna 8 (Industrial / Salomia),T-402,Critico,1795293552799,1795293552851,52
+operador12,Comuna 8 (Industrial / Salomia),T-402,Critico,1795293552799,1795293552851,52
+operador20,Comuna 8 (Industrial / Salomia),T-402,Critico,1795293552799,1795293552851,52
+operador24,Comuna 8 (Industrial / Salomia),T-402,Critico,1795293552799,1795293552852,53
+operador28,Comuna 8 (Industrial / Salomia),T-402,Critico,1795293552799,1795293552852,53
+operador01,Comuna 2 (Granada / Santa Mónica),T-103,Critico,1795293554063,1795293554127,64
+operador05,Comuna 2 (Granada / Santa Mónica),T-103,Critico,1795293554063,1795293554127,64
+operador09,Comuna 2 (Granada / Santa Mónica),T-103,Critico,1795293554063,1795293554127,64
+operador13,Comuna 2 (Granada / Santa Mónica),T-103,Critico,1795293554063,1795293554128,65
+operador17,Comuna 2 (Granada / Santa Mónica),T-103,Critico,1795293554063,1795293554128,65
+operador21,Comuna 2 (Granada / Santa Mónica),T-103,Critico,1795293554063,1795293554129,66
+operador25,Comuna 2 (Granada / Santa Mónica),T-103,Critico,1795293554063,1795293554129,66
+operador29,Comuna 2 (Granada / Santa Mónica),T-103,Critico,1795293554063,1795293554129,66
+operador12,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293554786,1795293554802,16
+operador08,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293554786,1795293554802,16
+operador04,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293554786,1795293554802,16
+operador16,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293554786,1795293554803,17
+operador28,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293554786,1795293554803,17
+operador24,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293554786,1795293554803,17
+operador20,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293554786,1795293554803,17
+operador05,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293556049,1795293556073,24
+operador09,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293556049,1795293556073,24
+operador13,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293556049,1795293556073,24
+operador01,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293556049,1795293556073,24
+operador21,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293556049,1795293556074,25
+operador25,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293556049,1795293556075,26
+operador29,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293556049,1795293556075,26
+operador17,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293556049,1795293556075,26
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-203,Critico,1795293556313,1795293556381,68
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-203,Critico,1795293556313,1795293556381,68
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-203,Critico,1795293556313,1795293556381,68
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-203,Critico,1795293556313,1795293556382,69
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-203,Critico,1795293556313,1795293556383,70
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-203,Critico,1795293556313,1795293556383,70
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-203,Critico,1795293556313,1795293556383,70
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-203,Critico,1795293556313,1795293556383,70
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293558299,1795293558318,19
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293558299,1795293558318,19
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293558299,1795293558318,19
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293558299,1795293558319,20
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293558299,1795293558319,20
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293558299,1795293558320,21
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293558299,1795293558320,21
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293558299,1795293558320,21
+operador07,Comuna 3 (San Antonio / El Peñón),T-303,Critico,1795293558563,1795293558659,96
+operador03,Comuna 3 (San Antonio / El Peñón),T-303,Critico,1795293558563,1795293558660,97
+operador11,Comuna 3 (San Antonio / El Peñón),T-303,Critico,1795293558563,1795293558660,97
+operador15,Comuna 3 (San Antonio / El Peñón),T-303,Critico,1795293558563,1795293558660,97
+operador23,Comuna 3 (San Antonio / El Peñón),T-303,Critico,1795293558563,1795293558661,98
+operador19,Comuna 3 (San Antonio / El Peñón),T-303,Critico,1795293558563,1795293558661,98
+operador27,Comuna 3 (San Antonio / El Peñón),T-303,Critico,1795293558563,1795293558661,98
+operador03,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293560549,1795293560572,23
+operador07,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293560549,1795293560572,23
+operador11,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293560549,1795293560573,24
+operador15,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293560549,1795293560573,24
+operador19,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293560549,1795293560574,25
+operador23,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293560549,1795293560574,25
+operador27,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293560549,1795293560574,25
+operador12,Comuna 8 (Industrial / Salomia),T-403,Critico,1795293560813,1795293560871,58
+operador04,Comuna 8 (Industrial / Salomia),T-403,Critico,1795293560813,1795293560871,58
+operador16,Comuna 8 (Industrial / Salomia),T-403,Critico,1795293560813,1795293560871,58
+operador08,Comuna 8 (Industrial / Salomia),T-403,Critico,1795293560813,1795293560871,58
+operador20,Comuna 8 (Industrial / Salomia),T-403,Critico,1795293560813,1795293560871,58
+operador28,Comuna 8 (Industrial / Salomia),T-403,Critico,1795293560813,1795293560871,58
+operador24,Comuna 8 (Industrial / Salomia),T-403,Critico,1795293560813,1795293560871,58
+operador09,Comuna 2 (Granada / Santa Mónica),T-104,Critico,1795293562075,1795293562141,66
+operador13,Comuna 2 (Granada / Santa Mónica),T-104,Critico,1795293562075,1795293562142,67
+operador05,Comuna 2 (Granada / Santa Mónica),T-104,Critico,1795293562075,1795293562143,68
+operador01,Comuna 2 (Granada / Santa Mónica),T-104,Critico,1795293562075,1795293562143,68
+operador25,Comuna 2 (Granada / Santa Mónica),T-104,Critico,1795293562075,1795293562143,68
+operador29,Comuna 2 (Granada / Santa Mónica),T-104,Critico,1795293562075,1795293562143,68
+operador21,Comuna 2 (Granada / Santa Mónica),T-104,Critico,1795293562075,1795293562144,69
+operador17,Comuna 2 (Granada / Santa Mónica),T-104,Critico,1795293562075,1795293562144,69
+operador12,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293562799,1795293562817,18
+operador16,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293562799,1795293562817,18
+operador08,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293562799,1795293562818,19
+operador04,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293562799,1795293562818,19
+operador28,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293562799,1795293562819,20
+operador24,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293562799,1795293562819,20
+operador20,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293562799,1795293562820,21
+operador05,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293564061,1795293564228,167
+operador09,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293564061,1795293564228,167
+operador01,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293564061,1795293564228,167
+operador13,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293564061,1795293564228,167
+operador25,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293564061,1795293564229,168
+operador21,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293564061,1795293564229,168
+operador17,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293564061,1795293564230,169
+operador29,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293564061,1795293564230,169
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-204,Critico,1795293564324,1795293564394,70
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-204,Critico,1795293564324,1795293564394,70
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-204,Critico,1795293564324,1795293564395,71
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-204,Critico,1795293564324,1795293564395,71
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-204,Critico,1795293564324,1795293564396,72
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-204,Critico,1795293564324,1795293564396,72
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-204,Critico,1795293564324,1795293564396,72
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-204,Critico,1795293564324,1795293564396,72
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293566312,1795293566334,22
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293566312,1795293566334,22
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293566312,1795293566334,22
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293566312,1795293566335,23
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293566312,1795293566335,23
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293566312,1795293566336,24
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293566312,1795293566336,24
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293566312,1795293566336,24
+operador07,Comuna 3 (San Antonio / El Peñón),T-304,Critico,1795293566576,1795293566658,82
+operador11,Comuna 3 (San Antonio / El Peñón),T-304,Critico,1795293566576,1795293566658,82
+operador03,Comuna 3 (San Antonio / El Peñón),T-304,Critico,1795293566576,1795293566659,83
+operador15,Comuna 3 (San Antonio / El Peñón),T-304,Critico,1795293566576,1795293566659,83
+operador23,Comuna 3 (San Antonio / El Peñón),T-304,Critico,1795293566576,1795293566660,84
+operador27,Comuna 3 (San Antonio / El Peñón),T-304,Critico,1795293566576,1795293566660,84
+operador19,Comuna 3 (San Antonio / El Peñón),T-304,Critico,1795293566576,1795293566660,84
+operador03,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293568562,1795293568578,16
+operador07,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293568562,1795293568578,16
+operador15,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293568562,1795293568579,17
+operador11,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293568562,1795293568579,17
+operador19,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293568562,1795293568579,17
+operador23,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293568562,1795293568580,18
+operador27,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293568562,1795293568580,18
+operador04,Comuna 8 (Industrial / Salomia),T-404,Critico,1795293568826,1795293568887,61
+operador16,Comuna 8 (Industrial / Salomia),T-404,Critico,1795293568826,1795293568887,61
+operador08,Comuna 8 (Industrial / Salomia),T-404,Critico,1795293568826,1795293568888,62
+operador12,Comuna 8 (Industrial / Salomia),T-404,Critico,1795293568826,1795293568888,62
+operador20,Comuna 8 (Industrial / Salomia),T-404,Critico,1795293568826,1795293568888,62
+operador24,Comuna 8 (Industrial / Salomia),T-404,Critico,1795293568826,1795293568889,63
+operador28,Comuna 8 (Industrial / Salomia),T-404,Critico,1795293568826,1795293568889,63
+operador09,Comuna 2 (Granada / Santa Mónica),T-105,Critico,1795293570088,1795293570147,59
+operador05,Comuna 2 (Granada / Santa Mónica),T-105,Critico,1795293570088,1795293570147,59
+operador01,Comuna 2 (Granada / Santa Mónica),T-105,Critico,1795293570088,1795293570147,59
+operador13,Comuna 2 (Granada / Santa Mónica),T-105,Critico,1795293570088,1795293570148,60
+operador25,Comuna 2 (Granada / Santa Mónica),T-105,Critico,1795293570088,1795293570148,60
+operador21,Comuna 2 (Granada / Santa Mónica),T-105,Critico,1795293570088,1795293570149,61
+operador17,Comuna 2 (Granada / Santa Mónica),T-105,Critico,1795293570088,1795293570149,61
+operador29,Comuna 2 (Granada / Santa Mónica),T-105,Critico,1795293570088,1795293570149,61
+operador04,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293570812,1795293570833,21
+operador12,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293570812,1795293570833,21
+operador08,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293570812,1795293570833,21
+operador16,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293570812,1795293570833,21
+operador20,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293570812,1795293570834,22
+operador28,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293570812,1795293570835,23
+operador24,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293570812,1795293570835,23
+operador05,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293572074,1795293572161,87
+operador09,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293572074,1795293572161,87
+operador01,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293572074,1795293572161,87
+operador13,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293572074,1795293572162,88
+operador25,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293572074,1795293572163,89
+operador29,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293572074,1795293572163,89
+operador21,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293572074,1795293572164,90
+operador17,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293572074,1795293572165,91
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-205,Critico,1795293572338,1795293572405,67
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-205,Critico,1795293572338,1795293572406,68
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-205,Critico,1795293572338,1795293572406,68
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-205,Critico,1795293572338,1795293572406,68
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-205,Critico,1795293572338,1795293572407,69
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-205,Critico,1795293572338,1795293572407,69
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-205,Critico,1795293572338,1795293572408,70
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-205,Critico,1795293572338,1795293572408,70
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293574324,1795293574365,41
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293574324,1795293574366,42
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293574324,1795293574366,42
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293574324,1795293574366,42
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293574324,1795293574366,42
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293574324,1795293574366,42
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293574324,1795293574367,43
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293574324,1795293574367,43
+operador07,Comuna 3 (San Antonio / El Peñón),T-305,Critico,1795293574587,1795293574659,72
+operador15,Comuna 3 (San Antonio / El Peñón),T-305,Critico,1795293574587,1795293574659,72
+operador03,Comuna 3 (San Antonio / El Peñón),T-305,Critico,1795293574587,1795293574659,72
+operador11,Comuna 3 (San Antonio / El Peñón),T-305,Critico,1795293574587,1795293574659,72
+operador23,Comuna 3 (San Antonio / El Peñón),T-305,Critico,1795293574587,1795293574660,73
+operador19,Comuna 3 (San Antonio / El Peñón),T-305,Critico,1795293574587,1795293574660,73
+operador27,Comuna 3 (San Antonio / El Peñón),T-305,Critico,1795293574587,1795293574661,74
+operador03,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293576574,1795293576586,12
+operador11,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293576574,1795293576587,13
+operador15,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293576574,1795293576587,13
+operador07,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293576574,1795293576587,13
+operador19,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293576574,1795293576587,13
+operador23,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293576574,1795293576587,13
+operador27,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293576574,1795293576587,13
+operador04,Comuna 8 (Industrial / Salomia),T-405,Critico,1795293576838,1795293576929,91
+operador12,Comuna 8 (Industrial / Salomia),T-405,Critico,1795293576838,1795293576929,91
+operador16,Comuna 8 (Industrial / Salomia),T-405,Critico,1795293576838,1795293576929,91
+operador08,Comuna 8 (Industrial / Salomia),T-405,Critico,1795293576838,1795293576929,91
+operador20,Comuna 8 (Industrial / Salomia),T-405,Critico,1795293576838,1795293576930,92
+operador28,Comuna 8 (Industrial / Salomia),T-405,Critico,1795293576838,1795293576930,92
+operador24,Comuna 8 (Industrial / Salomia),T-405,Critico,1795293576838,1795293576930,92
+operador09,Comuna 2 (Granada / Santa Mónica),T-106,Critico,1795293578099,1795293578164,65
+operador05,Comuna 2 (Granada / Santa Mónica),T-106,Critico,1795293578099,1795293578164,65
+operador01,Comuna 2 (Granada / Santa Mónica),T-106,Critico,1795293578099,1795293578164,65
+operador13,Comuna 2 (Granada / Santa Mónica),T-106,Critico,1795293578099,1795293578164,65
+operador25,Comuna 2 (Granada / Santa Mónica),T-106,Critico,1795293578099,1795293578164,65
+operador21,Comuna 2 (Granada / Santa Mónica),T-106,Critico,1795293578099,1795293578164,65
+operador17,Comuna 2 (Granada / Santa Mónica),T-106,Critico,1795293578099,1795293578164,65
+operador29,Comuna 2 (Granada / Santa Mónica),T-106,Critico,1795293578099,1795293578164,65
+operador12,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293578824,1795293578841,17
+operador16,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293578824,1795293578841,17
+operador04,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293578824,1795293578842,18
+operador08,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293578824,1795293578842,18
+operador28,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293578824,1795293578842,18
+operador20,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293578824,1795293578843,19
+operador24,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293578824,1795293578843,19
+operador05,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293580087,1795293580101,14
+operador01,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293580087,1795293580101,14
+operador13,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293580087,1795293580102,15
+operador09,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293580087,1795293580102,15
+operador29,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293580087,1795293580102,15
+operador21,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293580087,1795293580104,17
+operador17,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293580087,1795293580104,17
+operador25,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293580087,1795293580105,18
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-206,Critico,1795293580351,1795293580418,67
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-206,Critico,1795293580351,1795293580418,67
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-206,Critico,1795293580351,1795293580418,67
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-206,Critico,1795293580351,1795293580418,67
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-206,Critico,1795293580351,1795293580418,67
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-206,Critico,1795293580351,1795293580418,67
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-206,Critico,1795293580351,1795293580418,67
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-206,Critico,1795293580351,1795293580419,68
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293582337,1795293582358,21
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293582337,1795293582358,21
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293582337,1795293582358,21
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293582337,1795293582359,22
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293582337,1795293582359,22
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293582337,1795293582360,23
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293582337,1795293582360,23
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293582337,1795293582360,23
+operador11,Comuna 3 (San Antonio / El Peñón),T-306,Critico,1795293582601,1795293582667,66
+operador03,Comuna 3 (San Antonio / El Peñón),T-306,Critico,1795293582601,1795293582667,66
+operador07,Comuna 3 (San Antonio / El Peñón),T-306,Critico,1795293582601,1795293582667,66
+operador15,Comuna 3 (San Antonio / El Peñón),T-306,Critico,1795293582601,1795293582668,67
+operador27,Comuna 3 (San Antonio / El Peñón),T-306,Critico,1795293582601,1795293582668,67
+operador19,Comuna 3 (San Antonio / El Peñón),T-306,Critico,1795293582601,1795293582668,67
+operador23,Comuna 3 (San Antonio / El Peñón),T-306,Critico,1795293582601,1795293582669,68
+operador03,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293584587,1795293584603,16
+operador11,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293584587,1795293584603,16
+operador07,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293584587,1795293584604,17
+operador15,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293584587,1795293584604,17
+operador19,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293584587,1795293584604,17
+operador27,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293584587,1795293584605,18
+operador23,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293584587,1795293584605,18
+operador04,Comuna 8 (Industrial / Salomia),T-406,Critico,1795293584851,1795293584912,61
+operador12,Comuna 8 (Industrial / Salomia),T-406,Critico,1795293584851,1795293584912,61
+operador08,Comuna 8 (Industrial / Salomia),T-406,Critico,1795293584851,1795293584912,61
+operador16,Comuna 8 (Industrial / Salomia),T-406,Critico,1795293584851,1795293584913,62
+operador28,Comuna 8 (Industrial / Salomia),T-406,Critico,1795293584851,1795293584913,62
+operador20,Comuna 8 (Industrial / Salomia),T-406,Critico,1795293584851,1795293584914,63
+operador24,Comuna 8 (Industrial / Salomia),T-406,Critico,1795293584851,1795293584914,63
+operador05,Comuna 2 (Granada / Santa Mónica),T-107,Critico,1795293586114,1795293586172,58
+operador01,Comuna 2 (Granada / Santa Mónica),T-107,Critico,1795293586114,1795293586173,59
+operador09,Comuna 2 (Granada / Santa Mónica),T-107,Critico,1795293586114,1795293586173,59
+operador13,Comuna 2 (Granada / Santa Mónica),T-107,Critico,1795293586114,1795293586173,59
+operador21,Comuna 2 (Granada / Santa Mónica),T-107,Critico,1795293586114,1795293586173,59
+operador17,Comuna 2 (Granada / Santa Mónica),T-107,Critico,1795293586114,1795293586173,59
+operador25,Comuna 2 (Granada / Santa Mónica),T-107,Critico,1795293586114,1795293586173,59
+operador29,Comuna 2 (Granada / Santa Mónica),T-107,Critico,1795293586114,1795293586173,59
+operador04,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293586836,1795293586875,39
+operador08,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293586836,1795293586875,39
+operador16,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293586836,1795293586875,39
+operador12,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293586836,1795293586876,40
+operador20,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293586836,1795293586876,40
+operador24,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293586836,1795293586877,41
+operador28,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293586836,1795293586877,41
+operador13,Comuna 2 (Granada / Santa Mónica),T-106,Normal,1795293588099,1795293588118,19
+operador05,Comuna 2 (Granada / Santa Mónica),T-106,Normal,1795293588099,1795293588118,19
+operador01,Comuna 2 (Granada / Santa Mónica),T-106,Normal,1795293588099,1795293588119,20
+operador09,Comuna 2 (Granada / Santa Mónica),T-106,Normal,1795293588099,1795293588119,20
+operador29,Comuna 2 (Granada / Santa Mónica),T-106,Normal,1795293588099,1795293588120,21
+operador21,Comuna 2 (Granada / Santa Mónica),T-106,Normal,1795293588099,1795293588120,21
+operador17,Comuna 2 (Granada / Santa Mónica),T-106,Normal,1795293588099,1795293588120,21
+operador25,Comuna 2 (Granada / Santa Mónica),T-106,Normal,1795293588099,1795293588120,21
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-207,Critico,1795293588362,1795293588427,65
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-207,Critico,1795293588362,1795293588427,65
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-207,Critico,1795293588362,1795293588428,66
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-207,Critico,1795293588362,1795293588428,66
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-207,Critico,1795293588362,1795293588429,67
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-207,Critico,1795293588362,1795293588429,67
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-207,Critico,1795293588362,1795293588429,67
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-207,Critico,1795293588362,1795293588429,67
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-206,Normal,1795293590349,1795293590372,23
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-206,Normal,1795293590349,1795293590373,24
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-206,Normal,1795293590349,1795293590373,24
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-206,Normal,1795293590349,1795293590373,24
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-206,Normal,1795293590349,1795293590374,25
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-206,Normal,1795293590349,1795293590374,25
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-206,Normal,1795293590349,1795293590374,25
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-206,Normal,1795293590349,1795293590375,26
+operador15,Comuna 3 (San Antonio / El Peñón),T-307,Critico,1795293590614,1795293590682,68
+operador03,Comuna 3 (San Antonio / El Peñón),T-307,Critico,1795293590614,1795293590682,68
+operador07,Comuna 3 (San Antonio / El Peñón),T-307,Critico,1795293590614,1795293590683,69
+operador11,Comuna 3 (San Antonio / El Peñón),T-307,Critico,1795293590614,1795293590683,69
+operador19,Comuna 3 (San Antonio / El Peñón),T-307,Critico,1795293590614,1795293590683,69
+operador23,Comuna 3 (San Antonio / El Peñón),T-307,Critico,1795293590614,1795293590684,70
+operador27,Comuna 3 (San Antonio / El Peñón),T-307,Critico,1795293590614,1795293590684,70
+operador08,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293591924,1795293591960,36
+operador12,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293591924,1795293591960,36
+operador04,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293591924,1795293591960,36
+operador16,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293591924,1795293591960,36
+operador24,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293591924,1795293591961,37
+operador20,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293591924,1795293591961,37
+operador28,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293591924,1795293591961,37
+operador03,Comuna 3 (San Antonio / El Peñón),T-306,Normal,1795293592599,1795293592729,130
+operador07,Comuna 3 (San Antonio / El Peñón),T-306,Normal,1795293592599,1795293592729,130
+operador15,Comuna 3 (San Antonio / El Peñón),T-306,Normal,1795293592599,1795293592729,130
+operador11,Comuna 3 (San Antonio / El Peñón),T-306,Normal,1795293592599,1795293592730,131
+operador19,Comuna 3 (San Antonio / El Peñón),T-306,Normal,1795293592599,1795293592730,131
+operador23,Comuna 3 (San Antonio / El Peñón),T-306,Normal,1795293592599,1795293592730,131
+operador27,Comuna 3 (San Antonio / El Peñón),T-306,Normal,1795293592599,1795293592731,132
+operador08,Comuna 8 (Industrial / Salomia),T-407,Critico,1795293592863,1795293593009,146
+operador16,Comuna 8 (Industrial / Salomia),T-407,Critico,1795293592863,1795293593010,147
+operador12,Comuna 8 (Industrial / Salomia),T-407,Critico,1795293592863,1795293593010,147
+operador04,Comuna 8 (Industrial / Salomia),T-407,Critico,1795293592863,1795293593010,147
+operador24,Comuna 8 (Industrial / Salomia),T-407,Critico,1795293592863,1795293593010,147
+operador28,Comuna 8 (Industrial / Salomia),T-407,Critico,1795293592863,1795293593010,147
+operador20,Comuna 8 (Industrial / Salomia),T-407,Critico,1795293592863,1795293593010,147
+operador01,Comuna 2 (Granada / Santa Mónica),T-108,Critico,1795293594174,1795293594833,659
+operador13,Comuna 2 (Granada / Santa Mónica),T-108,Critico,1795293594174,1795293594833,659
+operador05,Comuna 2 (Granada / Santa Mónica),T-108,Critico,1795293594174,1795293594833,659
+operador09,Comuna 2 (Granada / Santa Mónica),T-108,Critico,1795293594174,1795293594834,660
+operador17,Comuna 2 (Granada / Santa Mónica),T-108,Critico,1795293594174,1795293594834,660
+operador29,Comuna 2 (Granada / Santa Mónica),T-108,Critico,1795293594174,1795293594834,660
+operador21,Comuna 2 (Granada / Santa Mónica),T-108,Critico,1795293594174,1795293594835,661
+operador25,Comuna 2 (Granada / Santa Mónica),T-108,Critico,1795293594174,1795293594835,661
+operador09,Comuna 2 (Granada / Santa Mónica),T-107,Normal,1795293596111,1795293596134,23
+operador01,Comuna 2 (Granada / Santa Mónica),T-107,Normal,1795293596111,1795293596134,23
+operador13,Comuna 2 (Granada / Santa Mónica),T-107,Normal,1795293596111,1795293596134,23
+operador05,Comuna 2 (Granada / Santa Mónica),T-107,Normal,1795293596111,1795293596134,23
+operador25,Comuna 2 (Granada / Santa Mónica),T-107,Normal,1795293596111,1795293596135,24
+operador17,Comuna 2 (Granada / Santa Mónica),T-107,Normal,1795293596111,1795293596135,24
+operador29,Comuna 2 (Granada / Santa Mónica),T-107,Normal,1795293596111,1795293596136,25
+operador21,Comuna 2 (Granada / Santa Mónica),T-107,Normal,1795293596111,1795293596136,25
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-208,Critico,1795293596376,1795293596443,67
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-208,Critico,1795293596376,1795293596443,67
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-208,Critico,1795293596376,1795293596443,67
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-208,Critico,1795293596376,1795293596443,67
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-208,Critico,1795293596376,1795293596443,67
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-208,Critico,1795293596376,1795293596443,67
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-208,Critico,1795293596376,1795293596444,68
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-208,Critico,1795293596376,1795293596444,68
+operador04,Comuna 8 (Industrial / Salomia),T-406,Normal,1795293597849,1795293597870,21
+operador12,Comuna 8 (Industrial / Salomia),T-406,Normal,1795293597849,1795293597870,21
+operador08,Comuna 8 (Industrial / Salomia),T-406,Normal,1795293597849,1795293597870,21
+operador16,Comuna 8 (Industrial / Salomia),T-406,Normal,1795293597849,1795293597871,22
+operador28,Comuna 8 (Industrial / Salomia),T-406,Normal,1795293597849,1795293597871,22
+operador20,Comuna 8 (Industrial / Salomia),T-406,Normal,1795293597849,1795293597871,22
+operador24,Comuna 8 (Industrial / Salomia),T-406,Normal,1795293597849,1795293597872,23
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-207,Normal,1795293598361,1795293598395,34
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-207,Normal,1795293598361,1795293598395,34
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-207,Normal,1795293598361,1795293598395,34
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-207,Normal,1795293598361,1795293598395,34
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-207,Normal,1795293598361,1795293598396,35
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-207,Normal,1795293598361,1795293598396,35
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-207,Normal,1795293598361,1795293598396,35
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-207,Normal,1795293598361,1795293598396,35
+operador11,Comuna 3 (San Antonio / El Peñón),T-308,Critico,1795293598626,1795293598688,62
+operador07,Comuna 3 (San Antonio / El Peñón),T-308,Critico,1795293598626,1795293598688,62
+operador03,Comuna 3 (San Antonio / El Peñón),T-308,Critico,1795293598626,1795293598688,62
+operador15,Comuna 3 (San Antonio / El Peñón),T-308,Critico,1795293598626,1795293598689,63
+operador27,Comuna 3 (San Antonio / El Peñón),T-308,Critico,1795293598626,1795293598689,63
+operador23,Comuna 3 (San Antonio / El Peñón),T-308,Critico,1795293598626,1795293598689,63
+operador19,Comuna 3 (San Antonio / El Peñón),T-308,Critico,1795293598626,1795293598690,64
+operador05,Comuna 2 (Granada / Santa Mónica),T-110,Alerta,1795293599149,1795293599189,40
+operador01,Comuna 2 (Granada / Santa Mónica),T-110,Alerta,1795293599149,1795293599189,40
+operador09,Comuna 2 (Granada / Santa Mónica),T-110,Alerta,1795293599149,1795293599189,40
+operador13,Comuna 2 (Granada / Santa Mónica),T-110,Alerta,1795293599149,1795293599189,40
+operador17,Comuna 2 (Granada / Santa Mónica),T-110,Alerta,1795293599149,1795293599190,41
+operador25,Comuna 2 (Granada / Santa Mónica),T-110,Alerta,1795293599149,1795293599190,41
+operador21,Comuna 2 (Granada / Santa Mónica),T-110,Alerta,1795293599149,1795293599191,42
+operador29,Comuna 2 (Granada / Santa Mónica),T-110,Alerta,1795293599149,1795293599191,42
+operador03,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795293600612,1795293600632,20
+operador11,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795293600612,1795293600633,21
+operador07,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795293600612,1795293600633,21
+operador15,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795293600612,1795293600633,21
+operador19,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795293600612,1795293600634,22
+operador27,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795293600612,1795293600634,22
+operador23,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795293600612,1795293600635,23
+operador04,Comuna 8 (Industrial / Salomia),T-408,Critico,1795293600875,1795293600942,67
+operador12,Comuna 8 (Industrial / Salomia),T-408,Critico,1795293600875,1795293600943,68
+operador08,Comuna 8 (Industrial / Salomia),T-408,Critico,1795293600875,1795293600943,68
+operador16,Comuna 8 (Industrial / Salomia),T-408,Critico,1795293600875,1795293600943,68
+operador28,Comuna 8 (Industrial / Salomia),T-408,Critico,1795293600875,1795293600944,69
+operador20,Comuna 8 (Industrial / Salomia),T-408,Critico,1795293600875,1795293600944,69
+operador24,Comuna 8 (Industrial / Salomia),T-408,Critico,1795293600875,1795293600944,69
+operador08,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293601924,1795293601944,20
+operador04,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293601924,1795293601944,20
+operador12,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293601924,1795293601945,21
+operador16,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293601924,1795293601945,21
+operador24,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293601924,1795293601946,22
+operador20,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293601924,1795293601946,22
+operador28,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293601924,1795293601946,22
+operador13,Comuna 2 (Granada / Santa Mónica),T-109,Critico,1795293602138,1795293602203,65
+operador01,Comuna 2 (Granada / Santa Mónica),T-109,Critico,1795293602138,1795293602203,65
+operador05,Comuna 2 (Granada / Santa Mónica),T-109,Critico,1795293602138,1795293602204,66
+operador09,Comuna 2 (Granada / Santa Mónica),T-109,Critico,1795293602138,1795293602204,66
+operador29,Comuna 2 (Granada / Santa Mónica),T-109,Critico,1795293602138,1795293602204,66
+operador17,Comuna 2 (Granada / Santa Mónica),T-109,Critico,1795293602138,1795293602204,66
+operador21,Comuna 2 (Granada / Santa Mónica),T-109,Critico,1795293602138,1795293602205,67
+operador25,Comuna 2 (Granada / Santa Mónica),T-109,Critico,1795293602138,1795293602205,67
+operador08,Comuna 8 (Industrial / Salomia),T-407,Normal,1795293602861,1795293602878,17
+operador04,Comuna 8 (Industrial / Salomia),T-407,Normal,1795293602861,1795293602879,18
+operador12,Comuna 8 (Industrial / Salomia),T-407,Normal,1795293602861,1795293602879,18
+operador16,Comuna 8 (Industrial / Salomia),T-407,Normal,1795293602861,1795293602879,18
+operador24,Comuna 8 (Industrial / Salomia),T-407,Normal,1795293602861,1795293602880,19
+operador20,Comuna 8 (Industrial / Salomia),T-407,Normal,1795293602861,1795293602880,19
+operador28,Comuna 8 (Industrial / Salomia),T-407,Normal,1795293602861,1795293602880,19
+operador01,Comuna 2 (Granada / Santa Mónica),T-108,Normal,1795293604124,1795293604139,15
+operador09,Comuna 2 (Granada / Santa Mónica),T-108,Normal,1795293604124,1795293604142,18
+operador17,Comuna 2 (Granada / Santa Mónica),T-108,Normal,1795293604124,1795293604142,18
+operador13,Comuna 2 (Granada / Santa Mónica),T-108,Normal,1795293604124,1795293604143,19
+operador05,Comuna 2 (Granada / Santa Mónica),T-108,Normal,1795293604124,1795293604143,19
+operador25,Comuna 2 (Granada / Santa Mónica),T-108,Normal,1795293604124,1795293604143,19
+operador29,Comuna 2 (Granada / Santa Mónica),T-108,Normal,1795293604124,1795293604143,19
+operador21,Comuna 2 (Granada / Santa Mónica),T-108,Normal,1795293604124,1795293604144,20
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-209,Critico,1795293604388,1795293604431,43
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-209,Critico,1795293604388,1795293604432,44
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-209,Critico,1795293604388,1795293604432,44
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-209,Critico,1795293604388,1795293604432,44
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-209,Critico,1795293604388,1795293604433,45
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-209,Critico,1795293604388,1795293604433,45
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-209,Critico,1795293604388,1795293604433,45
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-209,Critico,1795293604388,1795293604434,46
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-208,Normal,1795293606374,1795293606394,20
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-208,Normal,1795293606374,1795293606394,20
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-208,Normal,1795293606374,1795293606395,21
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-208,Normal,1795293606374,1795293606395,21
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-208,Normal,1795293606374,1795293606395,21
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-208,Normal,1795293606374,1795293606396,22
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-208,Normal,1795293606374,1795293606397,23
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-208,Normal,1795293606374,1795293606397,23
+operador07,Comuna 3 (San Antonio / El Peñón),T-309,Critico,1795293606638,1795293606753,115
+operador11,Comuna 3 (San Antonio / El Peñón),T-309,Critico,1795293606638,1795293606753,115
+operador15,Comuna 3 (San Antonio / El Peñón),T-309,Critico,1795293606638,1795293606753,115
+operador03,Comuna 3 (San Antonio / El Peñón),T-309,Critico,1795293606638,1795293606753,115
+operador23,Comuna 3 (San Antonio / El Peñón),T-309,Critico,1795293606638,1795293606754,116
+operador27,Comuna 3 (San Antonio / El Peñón),T-309,Critico,1795293606638,1795293606754,116
+operador19,Comuna 3 (San Antonio / El Peñón),T-309,Critico,1795293606638,1795293606755,117
+operador11,Comuna 3 (San Antonio / El Peñón),T-308,Normal,1795293608624,1795293608639,15
+operador15,Comuna 3 (San Antonio / El Peñón),T-308,Normal,1795293608624,1795293608639,15
+operador03,Comuna 3 (San Antonio / El Peñón),T-308,Normal,1795293608624,1795293608639,15
+operador07,Comuna 3 (San Antonio / El Peñón),T-308,Normal,1795293608624,1795293608640,16
+operador27,Comuna 3 (San Antonio / El Peñón),T-308,Normal,1795293608624,1795293608640,16
+operador19,Comuna 3 (San Antonio / El Peñón),T-308,Normal,1795293608624,1795293608640,16
+operador23,Comuna 3 (San Antonio / El Peñón),T-308,Normal,1795293608624,1795293608640,16
+operador12,Comuna 8 (Industrial / Salomia),T-409,Critico,1795293608888,1795293608956,68
+operador04,Comuna 8 (Industrial / Salomia),T-409,Critico,1795293608888,1795293608957,69
+operador08,Comuna 8 (Industrial / Salomia),T-409,Critico,1795293608888,1795293608957,69
+operador16,Comuna 8 (Industrial / Salomia),T-409,Critico,1795293608888,1795293608957,69
+operador28,Comuna 8 (Industrial / Salomia),T-409,Critico,1795293608888,1795293608957,69
+operador20,Comuna 8 (Industrial / Salomia),T-409,Critico,1795293608888,1795293608957,69
+operador24,Comuna 8 (Industrial / Salomia),T-409,Critico,1795293608888,1795293608958,70
+operador09,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293609149,1795293609165,16
+operador13,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293609149,1795293609165,16
+operador01,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293609149,1795293609165,16
+operador05,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293609149,1795293609165,16
+operador25,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293609149,1795293609166,17
+operador29,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293609149,1795293609166,17
+operador17,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293609149,1795293609166,17
+operador21,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293609149,1795293609166,17
+operador01,Comuna 2 (Granada / Santa Mónica),T-110,Critico,1795293610151,1795293610219,68
+operador05,Comuna 2 (Granada / Santa Mónica),T-110,Critico,1795293610151,1795293610219,68
+operador13,Comuna 2 (Granada / Santa Mónica),T-110,Critico,1795293610151,1795293610219,68
+operador09,Comuna 2 (Granada / Santa Mónica),T-110,Critico,1795293610151,1795293610220,69
+operador17,Comuna 2 (Granada / Santa Mónica),T-110,Critico,1795293610151,1795293610220,69
+operador21,Comuna 2 (Granada / Santa Mónica),T-110,Critico,1795293610151,1795293610220,69
+operador29,Comuna 2 (Granada / Santa Mónica),T-110,Critico,1795293610151,1795293610220,69
+operador25,Comuna 2 (Granada / Santa Mónica),T-110,Critico,1795293610151,1795293610220,69
+operador12,Comuna 8 (Industrial / Salomia),T-408,Normal,1795293610874,1795293610894,20
+operador04,Comuna 8 (Industrial / Salomia),T-408,Normal,1795293610874,1795293610894,20
+operador16,Comuna 8 (Industrial / Salomia),T-408,Normal,1795293610874,1795293610894,20
+operador08,Comuna 8 (Industrial / Salomia),T-408,Normal,1795293610874,1795293610895,21
+operador20,Comuna 8 (Industrial / Salomia),T-408,Normal,1795293610874,1795293610895,21
+operador28,Comuna 8 (Industrial / Salomia),T-408,Normal,1795293610874,1795293610895,21
+operador24,Comuna 8 (Industrial / Salomia),T-408,Normal,1795293610874,1795293610896,22
+operador01,Comuna 2 (Granada / Santa Mónica),T-109,Normal,1795293612137,1795293612154,17
+operador05,Comuna 2 (Granada / Santa Mónica),T-109,Normal,1795293612137,1795293612154,17
+operador09,Comuna 2 (Granada / Santa Mónica),T-109,Normal,1795293612137,1795293612155,18
+operador13,Comuna 2 (Granada / Santa Mónica),T-109,Normal,1795293612137,1795293612155,18
+operador17,Comuna 2 (Granada / Santa Mónica),T-109,Normal,1795293612137,1795293612155,18
+operador21,Comuna 2 (Granada / Santa Mónica),T-109,Normal,1795293612137,1795293612155,18
+operador25,Comuna 2 (Granada / Santa Mónica),T-109,Normal,1795293612137,1795293612156,19
+operador29,Comuna 2 (Granada / Santa Mónica),T-109,Normal,1795293612137,1795293612156,19
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-210,Critico,1795293612401,1795293612463,62
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-210,Critico,1795293612401,1795293612464,63
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-210,Critico,1795293612401,1795293612464,63
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-210,Critico,1795293612401,1795293612464,63
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-210,Critico,1795293612401,1795293612464,63
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-210,Critico,1795293612401,1795293612465,64
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-210,Critico,1795293612401,1795293612465,64
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-210,Critico,1795293612401,1795293612465,64
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-209,Normal,1795293614386,1795293614408,22
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-209,Normal,1795293614386,1795293614409,23
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-209,Normal,1795293614386,1795293614409,23
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-209,Normal,1795293614386,1795293614409,23
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-209,Normal,1795293614386,1795293614409,23
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-209,Normal,1795293614386,1795293614409,23
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-209,Normal,1795293614386,1795293614410,24
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-209,Normal,1795293614386,1795293614410,24
+operador03,Comuna 3 (San Antonio / El Peñón),T-310,Critico,1795293614650,1795293614702,52
+operador15,Comuna 3 (San Antonio / El Peñón),T-310,Critico,1795293614650,1795293614702,52
+operador11,Comuna 3 (San Antonio / El Peñón),T-310,Critico,1795293614650,1795293614703,53
+operador07,Comuna 3 (San Antonio / El Peñón),T-310,Critico,1795293614650,1795293614703,53
+operador19,Comuna 3 (San Antonio / El Peñón),T-310,Critico,1795293614650,1795293614703,53
+operador27,Comuna 3 (San Antonio / El Peñón),T-310,Critico,1795293614650,1795293614703,53
+operador23,Comuna 3 (San Antonio / El Peñón),T-310,Critico,1795293614650,1795293614704,54
+operador03,Comuna 3 (San Antonio / El Peñón),T-309,Normal,1795293616637,1795293616656,19
+operador15,Comuna 3 (San Antonio / El Peñón),T-309,Normal,1795293616637,1795293616656,19
+operador11,Comuna 3 (San Antonio / El Peñón),T-309,Normal,1795293616637,1795293616656,19
+operador07,Comuna 3 (San Antonio / El Peñón),T-309,Normal,1795293616637,1795293616656,19
+operador19,Comuna 3 (San Antonio / El Peñón),T-309,Normal,1795293616637,1795293616657,20
+operador27,Comuna 3 (San Antonio / El Peñón),T-309,Normal,1795293616637,1795293616657,20
+operador23,Comuna 3 (San Antonio / El Peñón),T-309,Normal,1795293616637,1795293616657,20
+operador12,Comuna 8 (Industrial / Salomia),T-410,Critico,1795293616901,1795293616964,63
+operador08,Comuna 8 (Industrial / Salomia),T-410,Critico,1795293616901,1795293616965,64
+operador16,Comuna 8 (Industrial / Salomia),T-410,Critico,1795293616901,1795293616965,64
+operador04,Comuna 8 (Industrial / Salomia),T-410,Critico,1795293616901,1795293616965,64
+operador28,Comuna 8 (Industrial / Salomia),T-410,Critico,1795293616901,1795293616965,64
+operador24,Comuna 8 (Industrial / Salomia),T-410,Critico,1795293616901,1795293616965,64
+operador20,Comuna 8 (Industrial / Salomia),T-410,Critico,1795293616901,1795293616966,65
+operador09,Comuna 2 (Granada / Santa Mónica),T-111,Critico,1795293618163,1795293618233,70
+operador13,Comuna 2 (Granada / Santa Mónica),T-111,Critico,1795293618163,1795293618233,70
+operador01,Comuna 2 (Granada / Santa Mónica),T-111,Critico,1795293618163,1795293618233,70
+operador05,Comuna 2 (Granada / Santa Mónica),T-111,Critico,1795293618163,1795293618234,71
+operador25,Comuna 2 (Granada / Santa Mónica),T-111,Critico,1795293618163,1795293618234,71
+operador29,Comuna 2 (Granada / Santa Mónica),T-111,Critico,1795293618163,1795293618235,72
+operador21,Comuna 2 (Granada / Santa Mónica),T-111,Critico,1795293618163,1795293618235,72
+operador17,Comuna 2 (Granada / Santa Mónica),T-111,Critico,1795293618163,1795293618235,72
+operador12,Comuna 8 (Industrial / Salomia),T-409,Normal,1795293618886,1795293618901,15
+operador04,Comuna 8 (Industrial / Salomia),T-409,Normal,1795293618886,1795293618901,15
+operador16,Comuna 8 (Industrial / Salomia),T-409,Normal,1795293618886,1795293618901,15
+operador08,Comuna 8 (Industrial / Salomia),T-409,Normal,1795293618886,1795293618901,15
+operador28,Comuna 8 (Industrial / Salomia),T-409,Normal,1795293618886,1795293618902,16
+operador20,Comuna 8 (Industrial / Salomia),T-409,Normal,1795293618886,1795293618902,16
+operador24,Comuna 8 (Industrial / Salomia),T-409,Normal,1795293618886,1795293618902,16
+operador05,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293620149,1795293620172,23
+operador13,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293620149,1795293620172,23
+operador01,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293620149,1795293620172,23
+operador09,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293620149,1795293620172,23
+operador21,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293620149,1795293620172,23
+operador29,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293620149,1795293620173,24
+operador17,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293620149,1795293620173,24
+operador25,Comuna 2 (Granada / Santa Mónica),T-110,Normal,1795293620149,1795293620173,24
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-211,Critico,1795293620413,1795293620539,126
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-211,Critico,1795293620413,1795293620539,126
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-211,Critico,1795293620413,1795293620539,126
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-211,Critico,1795293620413,1795293620539,126
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-211,Critico,1795293620413,1795293620540,127
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-211,Critico,1795293620413,1795293620540,127
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-211,Critico,1795293620413,1795293620540,127
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-211,Critico,1795293620413,1795293620540,127
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-210,Normal,1795293622399,1795293622450,51
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-210,Normal,1795293622399,1795293622450,51
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-210,Normal,1795293622399,1795293622450,51
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-210,Normal,1795293622399,1795293622450,51
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-210,Normal,1795293622399,1795293622451,52
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-210,Normal,1795293622399,1795293622451,52
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-210,Normal,1795293622399,1795293622451,52
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-210,Normal,1795293622399,1795293622452,53
+operador03,Comuna 3 (San Antonio / El Peñón),T-311,Critico,1795293622663,1795293622742,79
+operador15,Comuna 3 (San Antonio / El Peñón),T-311,Critico,1795293622663,1795293622742,79
+operador07,Comuna 3 (San Antonio / El Peñón),T-311,Critico,1795293622663,1795293622743,80
+operador11,Comuna 3 (San Antonio / El Peñón),T-311,Critico,1795293622663,1795293622743,80
+operador19,Comuna 3 (San Antonio / El Peñón),T-311,Critico,1795293622663,1795293622743,80
+operador23,Comuna 3 (San Antonio / El Peñón),T-311,Critico,1795293622663,1795293622744,81
+operador27,Comuna 3 (San Antonio / El Peñón),T-311,Critico,1795293622663,1795293622744,81
+operador03,Comuna 3 (San Antonio / El Peñón),T-310,Normal,1795293624649,1795293624671,22
+operador11,Comuna 3 (San Antonio / El Peñón),T-310,Normal,1795293624649,1795293624672,23
+operador07,Comuna 3 (San Antonio / El Peñón),T-310,Normal,1795293624649,1795293624672,23
+operador15,Comuna 3 (San Antonio / El Peñón),T-310,Normal,1795293624649,1795293624672,23
+operador27,Comuna 3 (San Antonio / El Peñón),T-310,Normal,1795293624649,1795293624672,23
+operador23,Comuna 3 (San Antonio / El Peñón),T-310,Normal,1795293624649,1795293624673,24
+operador19,Comuna 3 (San Antonio / El Peñón),T-310,Normal,1795293624649,1795293624673,24
+operador08,Comuna 8 (Industrial / Salomia),T-411,Critico,1795293624913,1795293624980,67
+operador04,Comuna 8 (Industrial / Salomia),T-411,Critico,1795293624913,1795293624980,67
+operador16,Comuna 8 (Industrial / Salomia),T-411,Critico,1795293624913,1795293624981,68
+operador12,Comuna 8 (Industrial / Salomia),T-411,Critico,1795293624913,1795293624981,68
+operador20,Comuna 8 (Industrial / Salomia),T-411,Critico,1795293624913,1795293624981,68
+operador24,Comuna 8 (Industrial / Salomia),T-411,Critico,1795293624913,1795293624981,68
+operador28,Comuna 8 (Industrial / Salomia),T-411,Critico,1795293624913,1795293624981,68
+operador05,Comuna 2 (Granada / Santa Mónica),T-112,Critico,1795293626175,1795293626241,66
+operador09,Comuna 2 (Granada / Santa Mónica),T-112,Critico,1795293626175,1795293626241,66
+operador01,Comuna 2 (Granada / Santa Mónica),T-112,Critico,1795293626175,1795293626241,66
+operador13,Comuna 2 (Granada / Santa Mónica),T-112,Critico,1795293626175,1795293626241,66
+operador21,Comuna 2 (Granada / Santa Mónica),T-112,Critico,1795293626175,1795293626242,67
+operador25,Comuna 2 (Granada / Santa Mónica),T-112,Critico,1795293626175,1795293626242,67
+operador17,Comuna 2 (Granada / Santa Mónica),T-112,Critico,1795293626175,1795293626242,67
+operador29,Comuna 2 (Granada / Santa Mónica),T-112,Critico,1795293626175,1795293626242,67
+operador08,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293626899,1795293626918,19
+operador16,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293626899,1795293626918,19
+operador12,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293626899,1795293626918,19
+operador24,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293626899,1795293626918,19
+operador04,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293626899,1795293626919,20
+operador28,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293626899,1795293626919,20
+operador20,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293626899,1795293626919,20
+operador05,Comuna 2 (Granada / Santa Mónica),T-111,Normal,1795293628162,1795293628177,15
+operador13,Comuna 2 (Granada / Santa Mónica),T-111,Normal,1795293628162,1795293628177,15
+operador09,Comuna 2 (Granada / Santa Mónica),T-111,Normal,1795293628162,1795293628177,15
+operador01,Comuna 2 (Granada / Santa Mónica),T-111,Normal,1795293628162,1795293628177,15
+operador21,Comuna 2 (Granada / Santa Mónica),T-111,Normal,1795293628162,1795293628177,15
+operador25,Comuna 2 (Granada / Santa Mónica),T-111,Normal,1795293628162,1795293628178,16
+operador29,Comuna 2 (Granada / Santa Mónica),T-111,Normal,1795293628162,1795293628178,16
+operador17,Comuna 2 (Granada / Santa Mónica),T-111,Normal,1795293628162,1795293628178,16
+operador09,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795293660211,1795293660230,19
+operador01,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795293660211,1795293660230,19
+operador13,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795293660211,1795293660230,19
+operador25,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795293660211,1795293660231,20
+operador17,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795293660211,1795293660231,20
+operador05,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795293660211,1795293660231,20
+operador29,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795293660211,1795293660231,20
+operador21,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795293660211,1795293660231,20
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-216,Critico,1795293660476,1795293660545,69
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-216,Critico,1795293660476,1795293660546,70
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-216,Critico,1795293660476,1795293660547,71
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-216,Critico,1795293660476,1795293660547,71
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-216,Critico,1795293660476,1795293660547,71
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-216,Critico,1795293660476,1795293660548,72
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-216,Critico,1795293660476,1795293660549,73
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-216,Critico,1795293660476,1795293660549,73
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-215,Normal,1795293662462,1795293662481,19
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-215,Normal,1795293662462,1795293662482,20
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-215,Normal,1795293662462,1795293662482,20
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-215,Normal,1795293662462,1795293662483,21
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-215,Normal,1795293662462,1795293662483,21
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-215,Normal,1795293662462,1795293662484,22
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-215,Normal,1795293662462,1795293662485,23
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-215,Normal,1795293662462,1795293662485,23
+operador07,Comuna 3 (San Antonio / El Peñón),T-316,Critico,1795293662725,1795293662788,63
+operador11,Comuna 3 (San Antonio / El Peñón),T-316,Critico,1795293662725,1795293662789,64
+operador03,Comuna 3 (San Antonio / El Peñón),T-316,Critico,1795293662725,1795293662789,64
+operador15,Comuna 3 (San Antonio / El Peñón),T-316,Critico,1795293662725,1795293662789,64
+operador23,Comuna 3 (San Antonio / El Peñón),T-316,Critico,1795293662725,1795293662789,64
+operador27,Comuna 3 (San Antonio / El Peñón),T-316,Critico,1795293662725,1795293662789,64
+operador19,Comuna 3 (San Antonio / El Peñón),T-316,Critico,1795293662725,1795293662789,64
+operador07,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795293664711,1795293664727,16
+operador03,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795293664711,1795293664728,17
+operador11,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795293664711,1795293664728,17
+operador15,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795293664711,1795293664729,18
+operador23,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795293664711,1795293664729,18
+operador19,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795293664711,1795293664730,19
+operador27,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795293664711,1795293664731,20
+operador08,Comuna 8 (Industrial / Salomia),T-416,Critico,1795293664974,1795293665035,61
+operador12,Comuna 8 (Industrial / Salomia),T-416,Critico,1795293664974,1795293665035,61
+operador04,Comuna 8 (Industrial / Salomia),T-416,Critico,1795293664974,1795293665035,61
+operador16,Comuna 8 (Industrial / Salomia),T-416,Critico,1795293664974,1795293665035,61
+operador28,Comuna 8 (Industrial / Salomia),T-416,Critico,1795293664974,1795293665035,61
+operador24,Comuna 8 (Industrial / Salomia),T-416,Critico,1795293664974,1795293665035,61
+operador20,Comuna 8 (Industrial / Salomia),T-416,Critico,1795293664974,1795293665035,61
+operador01,Comuna 2 (Granada / Santa Mónica),T-117,Critico,1795293666238,1795293666339,101
+operador05,Comuna 2 (Granada / Santa Mónica),T-117,Critico,1795293666238,1795293666339,101
+operador09,Comuna 2 (Granada / Santa Mónica),T-117,Critico,1795293666238,1795293666339,101
+operador13,Comuna 2 (Granada / Santa Mónica),T-117,Critico,1795293666238,1795293666339,101
+operador17,Comuna 2 (Granada / Santa Mónica),T-117,Critico,1795293666238,1795293666340,102
+operador21,Comuna 2 (Granada / Santa Mónica),T-117,Critico,1795293666238,1795293666341,103
+operador25,Comuna 2 (Granada / Santa Mónica),T-117,Critico,1795293666238,1795293666341,103
+operador29,Comuna 2 (Granada / Santa Mónica),T-117,Critico,1795293666238,1795293666341,103
+operador04,Comuna 8 (Industrial / Salomia),T-415,Normal,1795293666962,1795293666981,19
+operador16,Comuna 8 (Industrial / Salomia),T-415,Normal,1795293666962,1795293666981,19
+operador12,Comuna 8 (Industrial / Salomia),T-415,Normal,1795293666962,1795293666982,20
+operador08,Comuna 8 (Industrial / Salomia),T-415,Normal,1795293666962,1795293666982,20
+operador20,Comuna 8 (Industrial / Salomia),T-415,Normal,1795293666962,1795293666983,21
+operador28,Comuna 8 (Industrial / Salomia),T-415,Normal,1795293666962,1795293666983,21
+operador24,Comuna 8 (Industrial / Salomia),T-415,Normal,1795293666962,1795293666984,22
+operador01,Comuna 2 (Granada / Santa Mónica),T-116,Normal,1795293668224,1795293668241,17
+operador05,Comuna 2 (Granada / Santa Mónica),T-116,Normal,1795293668224,1795293668241,17
+operador13,Comuna 2 (Granada / Santa Mónica),T-116,Normal,1795293668224,1795293668242,18
+operador09,Comuna 2 (Granada / Santa Mónica),T-116,Normal,1795293668224,1795293668242,18
+operador17,Comuna 2 (Granada / Santa Mónica),T-116,Normal,1795293668224,1795293668243,19
+operador21,Comuna 2 (Granada / Santa Mónica),T-116,Normal,1795293668224,1795293668244,20
+operador29,Comuna 2 (Granada / Santa Mónica),T-116,Normal,1795293668224,1795293668244,20
+operador25,Comuna 2 (Granada / Santa Mónica),T-116,Normal,1795293668224,1795293668244,20
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-217,Critico,1795293668488,1795293668558,70
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-217,Critico,1795293668488,1795293668558,70
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-217,Critico,1795293668488,1795293668559,71
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-217,Critico,1795293668488,1795293668559,71
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-217,Critico,1795293668488,1795293668560,72
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-217,Critico,1795293668488,1795293668560,72
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-217,Critico,1795293668488,1795293668561,73
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-217,Critico,1795293668488,1795293668562,74
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-216,Normal,1795293670474,1795293670496,22
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-216,Normal,1795293670474,1795293670496,22
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-216,Normal,1795293670474,1795293670497,23
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-216,Normal,1795293670474,1795293670497,23
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-216,Normal,1795293670474,1795293670498,24
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-216,Normal,1795293670474,1795293670499,25
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-216,Normal,1795293670474,1795293670499,25
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-216,Normal,1795293670474,1795293670500,26
+operador07,Comuna 3 (San Antonio / El Peñón),T-317,Critico,1795293670738,1795293670805,67
+operador11,Comuna 3 (San Antonio / El Peñón),T-317,Critico,1795293670738,1795293670805,67
+operador03,Comuna 3 (San Antonio / El Peñón),T-317,Critico,1795293670738,1795293670805,67
+operador15,Comuna 3 (San Antonio / El Peñón),T-317,Critico,1795293670738,1795293670806,68
+operador27,Comuna 3 (San Antonio / El Peñón),T-317,Critico,1795293670738,1795293670807,69
+operador23,Comuna 3 (San Antonio / El Peñón),T-317,Critico,1795293670738,1795293670807,69
+operador19,Comuna 3 (San Antonio / El Peñón),T-317,Critico,1795293670738,1795293670808,70
+operador11,Comuna 3 (San Antonio / El Peñón),T-316,Normal,1795293672724,1795293672741,17
+operador07,Comuna 3 (San Antonio / El Peñón),T-316,Normal,1795293672724,1795293672742,18
+operador15,Comuna 3 (San Antonio / El Peñón),T-316,Normal,1795293672724,1795293672742,18
+operador03,Comuna 3 (San Antonio / El Peñón),T-316,Normal,1795293672724,1795293672743,19
+operador27,Comuna 3 (San Antonio / El Peñón),T-316,Normal,1795293672724,1795293672743,19
+operador23,Comuna 3 (San Antonio / El Peñón),T-316,Normal,1795293672724,1795293672744,20
+operador19,Comuna 3 (San Antonio / El Peñón),T-316,Normal,1795293672724,1795293672745,21
+operador04,Comuna 8 (Industrial / Salomia),T-417,Critico,1795293672988,1795293673050,62
+operador08,Comuna 8 (Industrial / Salomia),T-417,Critico,1795293672988,1795293673051,63
+operador12,Comuna 8 (Industrial / Salomia),T-417,Critico,1795293672988,1795293673051,63
+operador16,Comuna 8 (Industrial / Salomia),T-417,Critico,1795293672988,1795293673051,63
+operador20,Comuna 8 (Industrial / Salomia),T-417,Critico,1795293672988,1795293673052,64
+operador24,Comuna 8 (Industrial / Salomia),T-417,Critico,1795293672988,1795293673053,65
+operador28,Comuna 8 (Industrial / Salomia),T-417,Critico,1795293672988,1795293673053,65
+operador13,Comuna 2 (Granada / Santa Mónica),T-118,Critico,1795293674251,1795293674320,69
+operador09,Comuna 2 (Granada / Santa Mónica),T-118,Critico,1795293674251,1795293674321,70
+operador05,Comuna 2 (Granada / Santa Mónica),T-118,Critico,1795293674251,1795293674321,70
+operador01,Comuna 2 (Granada / Santa Mónica),T-118,Critico,1795293674251,1795293674322,71
+operador29,Comuna 2 (Granada / Santa Mónica),T-118,Critico,1795293674251,1795293674322,71
+operador25,Comuna 2 (Granada / Santa Mónica),T-118,Critico,1795293674251,1795293674322,71
+operador21,Comuna 2 (Granada / Santa Mónica),T-118,Critico,1795293674251,1795293674323,72
+operador17,Comuna 2 (Granada / Santa Mónica),T-118,Critico,1795293674251,1795293674323,72
+operador04,Comuna 8 (Industrial / Salomia),T-416,Normal,1795293674974,1795293674997,23
+operador08,Comuna 8 (Industrial / Salomia),T-416,Normal,1795293674974,1795293674997,23
+operador16,Comuna 8 (Industrial / Salomia),T-416,Normal,1795293674974,1795293674998,24
+operador12,Comuna 8 (Industrial / Salomia),T-416,Normal,1795293674974,1795293674998,24
+operador20,Comuna 8 (Industrial / Salomia),T-416,Normal,1795293674974,1795293674999,25
+operador24,Comuna 8 (Industrial / Salomia),T-416,Normal,1795293674974,1795293674999,25
+operador28,Comuna 8 (Industrial / Salomia),T-416,Normal,1795293674974,1795293674999,25
+operador13,Comuna 2 (Granada / Santa Mónica),T-117,Normal,1795293676237,1795293676306,69
+operador01,Comuna 2 (Granada / Santa Mónica),T-117,Normal,1795293676237,1795293676307,70
+operador09,Comuna 2 (Granada / Santa Mónica),T-117,Normal,1795293676237,1795293676307,70
+operador05,Comuna 2 (Granada / Santa Mónica),T-117,Normal,1795293676237,1795293676307,70
+operador17,Comuna 2 (Granada / Santa Mónica),T-117,Normal,1795293676237,1795293676308,71
+operador29,Comuna 2 (Granada / Santa Mónica),T-117,Normal,1795293676237,1795293676308,71
+operador25,Comuna 2 (Granada / Santa Mónica),T-117,Normal,1795293676237,1795293676309,72
+operador21,Comuna 2 (Granada / Santa Mónica),T-117,Normal,1795293676237,1795293676309,72
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-218,Critico,1795293676500,1795293676632,132
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-218,Critico,1795293676500,1795293676632,132
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-218,Critico,1795293676500,1795293676633,133
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-218,Critico,1795293676500,1795293676633,133
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-218,Critico,1795293676500,1795293676633,133
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-218,Critico,1795293676500,1795293676633,133
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-218,Critico,1795293676500,1795293676634,134
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-218,Critico,1795293676500,1795293676634,134
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-217,Normal,1795293678486,1795293678500,14
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-217,Normal,1795293678486,1795293678501,15
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-217,Normal,1795293678486,1795293678501,15
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-217,Normal,1795293678486,1795293678501,15
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-217,Normal,1795293678486,1795293678501,15
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-217,Normal,1795293678486,1795293678501,15
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-217,Normal,1795293678486,1795293678502,16
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-217,Normal,1795293678486,1795293678502,16
+operador07,Comuna 3 (San Antonio / El Peñón),T-318,Critico,1795293678751,1795293678827,76
+operador11,Comuna 3 (San Antonio / El Peñón),T-318,Critico,1795293678751,1795293678827,76
+operador03,Comuna 3 (San Antonio / El Peñón),T-318,Critico,1795293678751,1795293678828,77
+operador15,Comuna 3 (San Antonio / El Peñón),T-318,Critico,1795293678751,1795293678828,77
+operador23,Comuna 3 (San Antonio / El Peñón),T-318,Critico,1795293678751,1795293678829,78
+operador27,Comuna 3 (San Antonio / El Peñón),T-318,Critico,1795293678751,1795293678829,78
+operador19,Comuna 3 (San Antonio / El Peñón),T-318,Critico,1795293678751,1795293678830,79
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-203,Alerta,1795293680312,1795293680347,35
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-203,Alerta,1795293680312,1795293680347,35
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-203,Alerta,1795293680312,1795293680348,36
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-203,Alerta,1795293680312,1795293680348,36
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-203,Alerta,1795293680312,1795293680348,36
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-203,Alerta,1795293680312,1795293680349,37
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-203,Alerta,1795293680312,1795293680349,37
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-203,Alerta,1795293680312,1795293680350,38
+operador15,Comuna 3 (San Antonio / El Peñón),T-317,Normal,1795293680737,1795293680756,19
+operador07,Comuna 3 (San Antonio / El Peñón),T-317,Normal,1795293680737,1795293680757,20
+operador03,Comuna 3 (San Antonio / El Peñón),T-317,Normal,1795293680737,1795293680757,20
+operador11,Comuna 3 (San Antonio / El Peñón),T-317,Normal,1795293680737,1795293680758,21
+operador23,Comuna 3 (San Antonio / El Peñón),T-317,Normal,1795293680737,1795293680758,21
+operador19,Comuna 3 (San Antonio / El Peñón),T-317,Normal,1795293680737,1795293680759,22
+operador27,Comuna 3 (San Antonio / El Peñón),T-317,Normal,1795293680737,1795293680759,22
+operador04,Comuna 8 (Industrial / Salomia),T-418,Critico,1795293681000,1795293681065,65
+operador08,Comuna 8 (Industrial / Salomia),T-418,Critico,1795293681000,1795293681066,66
+operador20,Comuna 8 (Industrial / Salomia),T-418,Critico,1795293681000,1795293681066,66
+operador16,Comuna 8 (Industrial / Salomia),T-418,Critico,1795293681000,1795293681067,67
+operador12,Comuna 8 (Industrial / Salomia),T-418,Critico,1795293681000,1795293681067,67
+operador24,Comuna 8 (Industrial / Salomia),T-418,Critico,1795293681000,1795293681067,67
+operador28,Comuna 8 (Industrial / Salomia),T-418,Critico,1795293681000,1795293681068,68
+operador01,Comuna 2 (Granada / Santa Mónica),T-119,Critico,1795293682262,1795293682317,55
+operador05,Comuna 2 (Granada / Santa Mónica),T-119,Critico,1795293682262,1795293682317,55
+operador13,Comuna 2 (Granada / Santa Mónica),T-119,Critico,1795293682262,1795293682318,56
+operador09,Comuna 2 (Granada / Santa Mónica),T-119,Critico,1795293682262,1795293682318,56
+operador17,Comuna 2 (Granada / Santa Mónica),T-119,Critico,1795293682262,1795293682319,57
+operador21,Comuna 2 (Granada / Santa Mónica),T-119,Critico,1795293682262,1795293682319,57
+operador25,Comuna 2 (Granada / Santa Mónica),T-119,Critico,1795293682262,1795293682320,58
+operador29,Comuna 2 (Granada / Santa Mónica),T-119,Critico,1795293682262,1795293682320,58
+operador08,Comuna 8 (Industrial / Salomia),T-417,Normal,1795293682987,1795293683010,23
+operador04,Comuna 8 (Industrial / Salomia),T-417,Normal,1795293682987,1795293683010,23
+operador16,Comuna 8 (Industrial / Salomia),T-417,Normal,1795293682987,1795293683010,23
+operador12,Comuna 8 (Industrial / Salomia),T-417,Normal,1795293682987,1795293683011,24
+operador24,Comuna 8 (Industrial / Salomia),T-417,Normal,1795293682987,1795293683011,24
+operador20,Comuna 8 (Industrial / Salomia),T-417,Normal,1795293682987,1795293683012,25
+operador28,Comuna 8 (Industrial / Salomia),T-417,Normal,1795293682987,1795293683012,25
+operador05,Comuna 2 (Granada / Santa Mónica),T-118,Normal,1795293684249,1795293684269,20
+operador09,Comuna 2 (Granada / Santa Mónica),T-118,Normal,1795293684249,1795293684269,20
+operador01,Comuna 2 (Granada / Santa Mónica),T-118,Normal,1795293684249,1795293684269,20
+operador13,Comuna 2 (Granada / Santa Mónica),T-118,Normal,1795293684249,1795293684269,20
+operador21,Comuna 2 (Granada / Santa Mónica),T-118,Normal,1795293684249,1795293684269,20
+operador25,Comuna 2 (Granada / Santa Mónica),T-118,Normal,1795293684249,1795293684269,20
+operador17,Comuna 2 (Granada / Santa Mónica),T-118,Normal,1795293684249,1795293684269,20
+operador29,Comuna 2 (Granada / Santa Mónica),T-118,Normal,1795293684249,1795293684269,20
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-219,Critico,1795293684514,1795293684579,65
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-219,Critico,1795293684514,1795293684579,65
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-219,Critico,1795293684514,1795293684579,65
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-219,Critico,1795293684514,1795293684580,66
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-219,Critico,1795293684514,1795293684580,66
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-219,Critico,1795293684514,1795293684581,67
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-219,Critico,1795293684514,1795293684581,67
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-219,Critico,1795293684514,1795293684581,67
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-218,Normal,1795293686499,1795293686542,43
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-218,Normal,1795293686499,1795293686542,43
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-218,Normal,1795293686499,1795293686542,43
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-218,Normal,1795293686499,1795293686543,44
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-218,Normal,1795293686499,1795293686543,44
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-218,Normal,1795293686499,1795293686544,45
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-218,Normal,1795293686499,1795293686544,45
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-218,Normal,1795293686499,1795293686544,45
+operador03,Comuna 3 (San Antonio / El Peñón),T-319,Critico,1795293686763,1795293686892,129
+operador11,Comuna 3 (San Antonio / El Peñón),T-319,Critico,1795293686763,1795293686892,129
+operador07,Comuna 3 (San Antonio / El Peñón),T-319,Critico,1795293686763,1795293686892,129
+operador15,Comuna 3 (San Antonio / El Peñón),T-319,Critico,1795293686763,1795293686893,130
+operador19,Comuna 3 (San Antonio / El Peñón),T-319,Critico,1795293686763,1795293686893,130
+operador27,Comuna 3 (San Antonio / El Peñón),T-319,Critico,1795293686763,1795293686893,130
+operador23,Comuna 3 (San Antonio / El Peñón),T-319,Critico,1795293686763,1795293686894,131
+operador11,Comuna 3 (San Antonio / El Peñón),T-318,Normal,1795293688749,1795293688771,22
+operador07,Comuna 3 (San Antonio / El Peñón),T-318,Normal,1795293688749,1795293688772,23
+operador03,Comuna 3 (San Antonio / El Peñón),T-318,Normal,1795293688749,1795293688772,23
+operador15,Comuna 3 (San Antonio / El Peñón),T-318,Normal,1795293688749,1795293688773,24
+operador27,Comuna 3 (San Antonio / El Peñón),T-318,Normal,1795293688749,1795293688773,24
+operador23,Comuna 3 (San Antonio / El Peñón),T-318,Normal,1795293688749,1795293688773,24
+operador19,Comuna 3 (San Antonio / El Peñón),T-318,Normal,1795293688749,1795293688774,25
+operador04,Comuna 8 (Industrial / Salomia),T-419,Critico,1795293689013,1795293689148,135
+operador08,Comuna 8 (Industrial / Salomia),T-419,Critico,1795293689013,1795293689148,135
+operador16,Comuna 8 (Industrial / Salomia),T-419,Critico,1795293689013,1795293689149,136
+operador12,Comuna 8 (Industrial / Salomia),T-419,Critico,1795293689013,1795293689149,136
+operador20,Comuna 8 (Industrial / Salomia),T-419,Critico,1795293689013,1795293689149,136
+operador24,Comuna 8 (Industrial / Salomia),T-419,Critico,1795293689013,1795293689149,136
+operador28,Comuna 8 (Industrial / Salomia),T-419,Critico,1795293689013,1795293689150,137
+operador05,Comuna 2 (Granada / Santa Mónica),T-120,Critico,1795293690276,1795293690340,64
+operador01,Comuna 2 (Granada / Santa Mónica),T-120,Critico,1795293690276,1795293690341,65
+operador09,Comuna 2 (Granada / Santa Mónica),T-120,Critico,1795293690276,1795293690341,65
+operador13,Comuna 2 (Granada / Santa Mónica),T-120,Critico,1795293690276,1795293690341,65
+operador21,Comuna 2 (Granada / Santa Mónica),T-120,Critico,1795293690276,1795293690341,65
+operador17,Comuna 2 (Granada / Santa Mónica),T-120,Critico,1795293690276,1795293690341,65
+operador25,Comuna 2 (Granada / Santa Mónica),T-120,Critico,1795293690276,1795293690341,65
+operador29,Comuna 2 (Granada / Santa Mónica),T-120,Critico,1795293690276,1795293690341,65
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293690311,1795293690357,46
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293690311,1795293690357,46
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293690311,1795293690357,46
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293690311,1795293690357,46
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293690311,1795293690357,46
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293690311,1795293690357,46
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293690311,1795293690357,46
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293690311,1795293690358,47
+operador08,Comuna 8 (Industrial / Salomia),T-418,Normal,1795293690999,1795293691017,18
+operador16,Comuna 8 (Industrial / Salomia),T-418,Normal,1795293690999,1795293691018,19
+operador12,Comuna 8 (Industrial / Salomia),T-418,Normal,1795293690999,1795293691018,19
+operador04,Comuna 8 (Industrial / Salomia),T-418,Normal,1795293690999,1795293691018,19
+operador24,Comuna 8 (Industrial / Salomia),T-418,Normal,1795293690999,1795293691019,20
+operador28,Comuna 8 (Industrial / Salomia),T-418,Normal,1795293690999,1795293691019,20
+operador20,Comuna 8 (Industrial / Salomia),T-418,Normal,1795293690999,1795293691019,20
+operador05,Comuna 2 (Granada / Santa Mónica),T-119,Normal,1795293692262,1795293692278,16
+operador01,Comuna 2 (Granada / Santa Mónica),T-119,Normal,1795293692262,1795293692278,16
+operador13,Comuna 2 (Granada / Santa Mónica),T-119,Normal,1795293692262,1795293692278,16
+operador09,Comuna 2 (Granada / Santa Mónica),T-119,Normal,1795293692262,1795293692279,17
+operador21,Comuna 2 (Granada / Santa Mónica),T-119,Normal,1795293692262,1795293692279,17
+operador17,Comuna 2 (Granada / Santa Mónica),T-119,Normal,1795293692262,1795293692279,17
+operador29,Comuna 2 (Granada / Santa Mónica),T-119,Normal,1795293692262,1795293692280,18
+operador25,Comuna 2 (Granada / Santa Mónica),T-119,Normal,1795293692262,1795293692280,18
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-220,Critico,1795293692525,1795293692595,70
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-220,Critico,1795293692525,1795293692595,70
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-220,Critico,1795293692525,1795293692595,70
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-220,Critico,1795293692525,1795293692596,71
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-220,Critico,1795293692525,1795293692596,71
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-220,Critico,1795293692525,1795293692596,71
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-220,Critico,1795293692525,1795293692597,72
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-220,Critico,1795293692525,1795293692597,72
+operador11,Comuna 3 (San Antonio / El Peñón),T-311,Alerta,1795293692661,1795293692695,34
+operador07,Comuna 3 (San Antonio / El Peñón),T-311,Alerta,1795293692661,1795293692695,34
+operador03,Comuna 3 (San Antonio / El Peñón),T-311,Alerta,1795293692661,1795293692695,34
+operador15,Comuna 3 (San Antonio / El Peñón),T-311,Alerta,1795293692661,1795293692696,35
+operador27,Comuna 3 (San Antonio / El Peñón),T-311,Alerta,1795293692661,1795293692696,35
+operador23,Comuna 3 (San Antonio / El Peñón),T-311,Alerta,1795293692661,1795293692696,35
+operador19,Comuna 3 (San Antonio / El Peñón),T-311,Alerta,1795293692661,1795293692696,35
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-219,Normal,1795293694512,1795293694534,22
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-219,Normal,1795293694512,1795293694534,22
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-219,Normal,1795293694512,1795293694534,22
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-219,Normal,1795293694512,1795293694535,23
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-219,Normal,1795293694512,1795293694535,23
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-219,Normal,1795293694512,1795293694535,23
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-219,Normal,1795293694512,1795293694535,23
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-219,Normal,1795293694512,1795293694536,24
+operador03,Comuna 3 (San Antonio / El Peñón),T-320,Critico,1795293694775,1795293694842,67
+operador11,Comuna 3 (San Antonio / El Peñón),T-320,Critico,1795293694775,1795293694843,68
+operador15,Comuna 3 (San Antonio / El Peñón),T-320,Critico,1795293694775,1795293694843,68
+operador07,Comuna 3 (San Antonio / El Peñón),T-320,Critico,1795293694775,1795293694843,68
+operador27,Comuna 3 (San Antonio / El Peñón),T-320,Critico,1795293694775,1795293694844,69
+operador19,Comuna 3 (San Antonio / El Peñón),T-320,Critico,1795293694775,1795293694844,69
+operador23,Comuna 3 (San Antonio / El Peñón),T-320,Critico,1795293694775,1795293694844,69
+operador11,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293696762,1795293696781,19
+operador07,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293696762,1795293696781,19
+operador15,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293696762,1795293696782,20
+operador03,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293696762,1795293696782,20
+operador27,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293696762,1795293696783,21
+operador23,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293696762,1795293696783,21
+operador19,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293696762,1795293696783,21
+operador04,Comuna 8 (Industrial / Salomia),T-420,Critico,1795293697026,1795293697107,81
+operador08,Comuna 8 (Industrial / Salomia),T-420,Critico,1795293697026,1795293697107,81
+operador16,Comuna 8 (Industrial / Salomia),T-420,Critico,1795293697026,1795293697107,81
+operador12,Comuna 8 (Industrial / Salomia),T-420,Critico,1795293697026,1795293697108,82
+operador20,Comuna 8 (Industrial / Salomia),T-420,Critico,1795293697026,1795293697108,82
+operador24,Comuna 8 (Industrial / Salomia),T-420,Critico,1795293697026,1795293697109,83
+operador28,Comuna 8 (Industrial / Salomia),T-420,Critico,1795293697026,1795293697109,83
+operador09,Comuna 2 (Granada / Santa Mónica),T-101,SinServicio,1795293698039,1795293698100,61
+operador01,Comuna 2 (Granada / Santa Mónica),T-101,SinServicio,1795293698039,1795293698100,61
+operador05,Comuna 2 (Granada / Santa Mónica),T-101,SinServicio,1795293698039,1795293698101,62
+operador13,Comuna 2 (Granada / Santa Mónica),T-101,SinServicio,1795293698039,1795293698101,62
+operador25,Comuna 2 (Granada / Santa Mónica),T-101,SinServicio,1795293698039,1795293698102,63
+operador17,Comuna 2 (Granada / Santa Mónica),T-101,SinServicio,1795293698039,1795293698102,63
+operador21,Comuna 2 (Granada / Santa Mónica),T-101,SinServicio,1795293698039,1795293698102,63
+operador29,Comuna 2 (Granada / Santa Mónica),T-101,SinServicio,1795293698039,1795293698102,63
+operador04,Comuna 8 (Industrial / Salomia),T-419,Normal,1795293699012,1795293699026,14
+operador08,Comuna 8 (Industrial / Salomia),T-419,Normal,1795293699012,1795293699026,14
+operador16,Comuna 8 (Industrial / Salomia),T-419,Normal,1795293699012,1795293699026,14
+operador12,Comuna 8 (Industrial / Salomia),T-419,Normal,1795293699012,1795293699027,15
+operador20,Comuna 8 (Industrial / Salomia),T-419,Normal,1795293699012,1795293699027,15
+operador24,Comuna 8 (Industrial / Salomia),T-419,Normal,1795293699012,1795293699028,16
+operador28,Comuna 8 (Industrial / Salomia),T-419,Normal,1795293699012,1795293699028,16
+operador01,Comuna 2 (Granada / Santa Mónica),T-120,Normal,1795293700274,1795293700305,31
+operador09,Comuna 2 (Granada / Santa Mónica),T-120,Normal,1795293700274,1795293700305,31
+operador13,Comuna 2 (Granada / Santa Mónica),T-120,Normal,1795293700274,1795293700305,31
+operador05,Comuna 2 (Granada / Santa Mónica),T-120,Normal,1795293700274,1795293700306,32
+operador17,Comuna 2 (Granada / Santa Mónica),T-120,Normal,1795293700274,1795293700307,33
+operador25,Comuna 2 (Granada / Santa Mónica),T-120,Normal,1795293700274,1795293700307,33
+operador29,Comuna 2 (Granada / Santa Mónica),T-120,Normal,1795293700274,1795293700307,33
+operador21,Comuna 2 (Granada / Santa Mónica),T-120,Normal,1795293700274,1795293700308,34
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-201,SinServicio,1795293700288,1795293700354,66
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-201,SinServicio,1795293700288,1795293700354,66
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-201,SinServicio,1795293700288,1795293700354,66
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-201,SinServicio,1795293700288,1795293700355,67
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-201,SinServicio,1795293700288,1795293700355,67
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-201,SinServicio,1795293700288,1795293700356,68
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-201,SinServicio,1795293700288,1795293700356,68
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-201,SinServicio,1795293700288,1795293700356,68
+operador04,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293701937,1795293701974,37
+operador12,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293701937,1795293701974,37
+operador08,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293701937,1795293701974,37
+operador16,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293701937,1795293701975,38
+operador20,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293701937,1795293701975,38
+operador28,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293701937,1795293701975,38
+operador24,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293701937,1795293701976,39
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-220,Normal,1795293702524,1795293702541,17
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-220,Normal,1795293702524,1795293702541,17
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-220,Normal,1795293702524,1795293702541,17
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-220,Normal,1795293702524,1795293702541,17
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-220,Normal,1795293702524,1795293702542,18
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-220,Normal,1795293702524,1795293702542,18
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-220,Normal,1795293702524,1795293702542,18
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-220,Normal,1795293702524,1795293702542,18
+operador11,Comuna 3 (San Antonio / El Peñón),T-301,SinServicio,1795293702538,1795293702600,62
+operador15,Comuna 3 (San Antonio / El Peñón),T-301,SinServicio,1795293702538,1795293702600,62
+operador07,Comuna 3 (San Antonio / El Peñón),T-301,SinServicio,1795293702538,1795293702601,63
+operador03,Comuna 3 (San Antonio / El Peñón),T-301,SinServicio,1795293702538,1795293702601,63
+operador27,Comuna 3 (San Antonio / El Peñón),T-301,SinServicio,1795293702538,1795293702602,64
+operador23,Comuna 3 (San Antonio / El Peñón),T-301,SinServicio,1795293702538,1795293702602,64
+operador19,Comuna 3 (San Antonio / El Peñón),T-301,SinServicio,1795293702538,1795293702602,64
+operador07,Comuna 3 (San Antonio / El Peñón),T-311,Normal,1795293702662,1795293702684,22
+operador15,Comuna 3 (San Antonio / El Peñón),T-311,Normal,1795293702662,1795293702684,22
+operador03,Comuna 3 (San Antonio / El Peñón),T-311,Normal,1795293702662,1795293702684,22
+operador11,Comuna 3 (San Antonio / El Peñón),T-311,Normal,1795293702662,1795293702684,22
+operador23,Comuna 3 (San Antonio / El Peñón),T-311,Normal,1795293702662,1795293702685,23
+operador19,Comuna 3 (San Antonio / El Peñón),T-311,Normal,1795293702662,1795293702685,23
+operador27,Comuna 3 (San Antonio / El Peñón),T-311,Normal,1795293702662,1795293702686,24
+operador15,Comuna 3 (San Antonio / El Peñón),T-320,Normal,1795293704774,1795293704795,21
+operador07,Comuna 3 (San Antonio / El Peñón),T-320,Normal,1795293704774,1795293704796,22
+operador03,Comuna 3 (San Antonio / El Peñón),T-320,Normal,1795293704774,1795293704796,22
+operador11,Comuna 3 (San Antonio / El Peñón),T-320,Normal,1795293704774,1795293704796,22
+operador23,Comuna 3 (San Antonio / El Peñón),T-320,Normal,1795293704774,1795293704797,23
+operador19,Comuna 3 (San Antonio / El Peñón),T-320,Normal,1795293704774,1795293704797,23
+operador27,Comuna 3 (San Antonio / El Peñón),T-320,Normal,1795293704774,1795293704797,23
+operador12,Comuna 8 (Industrial / Salomia),T-401,SinServicio,1795293704788,1795293704862,74
+operador16,Comuna 8 (Industrial / Salomia),T-401,SinServicio,1795293704788,1795293704862,74
+operador04,Comuna 8 (Industrial / Salomia),T-401,SinServicio,1795293704788,1795293704863,75
+operador08,Comuna 8 (Industrial / Salomia),T-401,SinServicio,1795293704788,1795293704863,75
+operador28,Comuna 8 (Industrial / Salomia),T-401,SinServicio,1795293704788,1795293704863,75
+operador20,Comuna 8 (Industrial / Salomia),T-401,SinServicio,1795293704788,1795293704864,76
+operador24,Comuna 8 (Industrial / Salomia),T-401,SinServicio,1795293704788,1795293704864,76
+operador09,Comuna 2 (Granada / Santa Mónica),T-102,SinServicio,1795293706051,1795293706114,63
+operador13,Comuna 2 (Granada / Santa Mónica),T-102,SinServicio,1795293706051,1795293706115,64
+operador05,Comuna 2 (Granada / Santa Mónica),T-102,SinServicio,1795293706051,1795293706115,64
+operador01,Comuna 2 (Granada / Santa Mónica),T-102,SinServicio,1795293706051,1795293706115,64
+operador25,Comuna 2 (Granada / Santa Mónica),T-102,SinServicio,1795293706051,1795293706116,65
+operador21,Comuna 2 (Granada / Santa Mónica),T-102,SinServicio,1795293706051,1795293706116,65
+operador29,Comuna 2 (Granada / Santa Mónica),T-102,SinServicio,1795293706051,1795293706116,65
+operador17,Comuna 2 (Granada / Santa Mónica),T-102,SinServicio,1795293706051,1795293706116,65
+operador04,Comuna 8 (Industrial / Salomia),T-420,Normal,1795293707024,1795293707042,18
+operador08,Comuna 8 (Industrial / Salomia),T-420,Normal,1795293707024,1795293707042,18
+operador16,Comuna 8 (Industrial / Salomia),T-420,Normal,1795293707024,1795293707042,18
+operador12,Comuna 8 (Industrial / Salomia),T-420,Normal,1795293707024,1795293707043,19
+operador20,Comuna 8 (Industrial / Salomia),T-420,Normal,1795293707024,1795293707043,19
+operador24,Comuna 8 (Industrial / Salomia),T-420,Normal,1795293707024,1795293707043,19
+operador28,Comuna 8 (Industrial / Salomia),T-420,Normal,1795293707024,1795293707044,20
+operador13,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293708037,1795293708060,23
+operador09,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293708037,1795293708061,24
+operador01,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293708037,1795293708061,24
+operador05,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293708037,1795293708061,24
+operador29,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293708037,1795293708062,25
+operador25,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293708037,1795293708062,25
+operador21,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293708037,1795293708062,25
+operador17,Comuna 2 (Granada / Santa Mónica),T-101,Normal,1795293708037,1795293708063,26
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-202,SinServicio,1795293708301,1795293708369,68
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-202,SinServicio,1795293708301,1795293708369,68
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-202,SinServicio,1795293708301,1795293708369,68
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-202,SinServicio,1795293708301,1795293708369,68
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-202,SinServicio,1795293708301,1795293708370,69
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-202,SinServicio,1795293708301,1795293708370,69
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-202,SinServicio,1795293708301,1795293708370,69
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-202,SinServicio,1795293708301,1795293708370,69
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293710286,1795293710305,19
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293710286,1795293710305,19
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293710286,1795293710305,19
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293710286,1795293710305,19
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293710286,1795293710306,20
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293710286,1795293710306,20
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293710286,1795293710306,20
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-201,Normal,1795293710286,1795293710307,21
+operador11,Comuna 3 (San Antonio / El Peñón),T-302,SinServicio,1795293710550,1795293710614,64
+operador15,Comuna 3 (San Antonio / El Peñón),T-302,SinServicio,1795293710550,1795293710614,64
+operador03,Comuna 3 (San Antonio / El Peñón),T-302,SinServicio,1795293710550,1795293710614,64
+operador07,Comuna 3 (San Antonio / El Peñón),T-302,SinServicio,1795293710550,1795293710614,64
+operador27,Comuna 3 (San Antonio / El Peñón),T-302,SinServicio,1795293710550,1795293710615,65
+operador19,Comuna 3 (San Antonio / El Peñón),T-302,SinServicio,1795293710550,1795293710615,65
+operador23,Comuna 3 (San Antonio / El Peñón),T-302,SinServicio,1795293710550,1795293710615,65
+operador08,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293711937,1795293711958,21
+operador12,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293711937,1795293711958,21
+operador04,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293711937,1795293711958,21
+operador16,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293711937,1795293711958,21
+operador24,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293711937,1795293711959,22
+operador28,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293711937,1795293711960,23
+operador20,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293711937,1795293711960,23
+operador03,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293712537,1795293712551,14
+operador11,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293712537,1795293712552,15
+operador15,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293712537,1795293712552,15
+operador07,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293712537,1795293712552,15
+operador19,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293712537,1795293712552,15
+operador27,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293712537,1795293712553,16
+operador23,Comuna 3 (San Antonio / El Peñón),T-301,Normal,1795293712537,1795293712553,16
+operador04,Comuna 8 (Industrial / Salomia),T-402,SinServicio,1795293712800,1795293712869,69
+operador12,Comuna 8 (Industrial / Salomia),T-402,SinServicio,1795293712800,1795293712869,69
+operador08,Comuna 8 (Industrial / Salomia),T-402,SinServicio,1795293712800,1795293712869,69
+operador16,Comuna 8 (Industrial / Salomia),T-402,SinServicio,1795293712800,1795293712869,69
+operador28,Comuna 8 (Industrial / Salomia),T-402,SinServicio,1795293712800,1795293712870,70
+operador20,Comuna 8 (Industrial / Salomia),T-402,SinServicio,1795293712800,1795293712870,70
+operador24,Comuna 8 (Industrial / Salomia),T-402,SinServicio,1795293712800,1795293712870,70
+operador09,Comuna 2 (Granada / Santa Mónica),T-103,SinServicio,1795293714063,1795293714113,50
+operador01,Comuna 2 (Granada / Santa Mónica),T-103,SinServicio,1795293714063,1795293714113,50
+operador05,Comuna 2 (Granada / Santa Mónica),T-103,SinServicio,1795293714063,1795293714113,50
+operador13,Comuna 2 (Granada / Santa Mónica),T-103,SinServicio,1795293714063,1795293714113,50
+operador25,Comuna 2 (Granada / Santa Mónica),T-103,SinServicio,1795293714063,1795293714114,51
+operador17,Comuna 2 (Granada / Santa Mónica),T-103,SinServicio,1795293714063,1795293714114,51
+operador21,Comuna 2 (Granada / Santa Mónica),T-103,SinServicio,1795293714063,1795293714114,51
+operador29,Comuna 2 (Granada / Santa Mónica),T-103,SinServicio,1795293714063,1795293714114,51
+operador08,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293714787,1795293714886,99
+operador04,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293714787,1795293714886,99
+operador12,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293714787,1795293714886,99
+operador16,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293714787,1795293714887,100
+operador24,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293714787,1795293714887,100
+operador20,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293714787,1795293714887,100
+operador28,Comuna 8 (Industrial / Salomia),T-401,Normal,1795293714787,1795293714887,100
+operador09,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293716049,1795293716337,288
+operador05,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293716049,1795293716337,288
+operador01,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293716049,1795293716337,288
+operador13,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293716049,1795293716341,292
+operador25,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293716049,1795293716341,292
+operador17,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293716049,1795293716341,292
+operador21,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293716049,1795293716341,292
+operador29,Comuna 2 (Granada / Santa Mónica),T-102,Normal,1795293716049,1795293716342,293
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-203,SinServicio,1795293716339,1795293717313,974
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-203,SinServicio,1795293716339,1795293717314,975
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-203,SinServicio,1795293716339,1795293717314,975
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-203,SinServicio,1795293716339,1795293717314,975
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-203,SinServicio,1795293716339,1795293717315,976
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-203,SinServicio,1795293716339,1795293717315,976
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-203,SinServicio,1795293716339,1795293717315,976
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-203,SinServicio,1795293716339,1795293717315,976
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293718299,1795293718320,21
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293718299,1795293718320,21
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293718299,1795293718321,22
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293718299,1795293718321,22
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293718299,1795293718321,22
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293718299,1795293718322,23
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293718299,1795293718322,23
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-202,Normal,1795293718299,1795293718323,24
+operador03,Comuna 3 (San Antonio / El Peñón),T-303,SinServicio,1795293718563,1795293718629,66
+operador07,Comuna 3 (San Antonio / El Peñón),T-303,SinServicio,1795293718563,1795293718629,66
+operador11,Comuna 3 (San Antonio / El Peñón),T-303,SinServicio,1795293718563,1795293718629,66
+operador15,Comuna 3 (San Antonio / El Peñón),T-303,SinServicio,1795293718563,1795293718630,67
+operador23,Comuna 3 (San Antonio / El Peñón),T-303,SinServicio,1795293718563,1795293718631,68
+operador19,Comuna 3 (San Antonio / El Peñón),T-303,SinServicio,1795293718563,1795293718631,68
+operador27,Comuna 3 (San Antonio / El Peñón),T-303,SinServicio,1795293718563,1795293718631,68
+operador15,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293720549,1795293720566,17
+operador07,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293720549,1795293720567,18
+operador03,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293720549,1795293720567,18
+operador11,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293720549,1795293720567,18
+operador23,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293720549,1795293720568,19
+operador19,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293720549,1795293720568,19
+operador27,Comuna 3 (San Antonio / El Peñón),T-302,Normal,1795293720549,1795293720568,19
+operador04,Comuna 8 (Industrial / Salomia),T-403,SinServicio,1795293720813,1795293720882,69
+operador16,Comuna 8 (Industrial / Salomia),T-403,SinServicio,1795293720813,1795293720883,70
+operador12,Comuna 8 (Industrial / Salomia),T-403,SinServicio,1795293720813,1795293720883,70
+operador08,Comuna 8 (Industrial / Salomia),T-403,SinServicio,1795293720813,1795293720883,70
+operador20,Comuna 8 (Industrial / Salomia),T-403,SinServicio,1795293720813,1795293720883,70
+operador28,Comuna 8 (Industrial / Salomia),T-403,SinServicio,1795293720813,1795293720883,70
+operador24,Comuna 8 (Industrial / Salomia),T-403,SinServicio,1795293720813,1795293720884,71
+operador13,Comuna 2 (Granada / Santa Mónica),T-104,SinServicio,1795293722076,1795293722144,68
+operador05,Comuna 2 (Granada / Santa Mónica),T-104,SinServicio,1795293722076,1795293722144,68
+operador01,Comuna 2 (Granada / Santa Mónica),T-104,SinServicio,1795293722076,1795293722144,68
+operador09,Comuna 2 (Granada / Santa Mónica),T-104,SinServicio,1795293722076,1795293722144,68
+operador29,Comuna 2 (Granada / Santa Mónica),T-104,SinServicio,1795293722076,1795293722144,68
+operador21,Comuna 2 (Granada / Santa Mónica),T-104,SinServicio,1795293722076,1795293722145,69
+operador17,Comuna 2 (Granada / Santa Mónica),T-104,SinServicio,1795293722076,1795293722145,69
+operador25,Comuna 2 (Granada / Santa Mónica),T-104,SinServicio,1795293722076,1795293722145,69
+operador04,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293722799,1795293722820,21
+operador08,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293722799,1795293722820,21
+operador16,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293722799,1795293722821,22
+operador12,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293722799,1795293722821,22
+operador20,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293722799,1795293722821,22
+operador24,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293722799,1795293722821,22
+operador28,Comuna 8 (Industrial / Salomia),T-402,Normal,1795293722799,1795293722821,22
+operador05,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293724062,1795293724081,19
+operador13,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293724062,1795293724081,19
+operador09,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293724062,1795293724081,19
+operador01,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293724062,1795293724081,19
+operador21,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293724062,1795293724081,19
+operador29,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293724062,1795293724082,20
+operador25,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293724062,1795293724082,20
+operador17,Comuna 2 (Granada / Santa Mónica),T-103,Normal,1795293724062,1795293724082,20
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-204,SinServicio,1795293724326,1795293724406,80
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-204,SinServicio,1795293724326,1795293724407,81
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-204,SinServicio,1795293724326,1795293724407,81
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-204,SinServicio,1795293724326,1795293724407,81
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-204,SinServicio,1795293724326,1795293724407,81
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-204,SinServicio,1795293724326,1795293724408,82
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-204,SinServicio,1795293724326,1795293724408,82
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-204,SinServicio,1795293724326,1795293724408,82
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293726312,1795293726334,22
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293726312,1795293726334,22
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293726312,1795293726335,23
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293726312,1795293726335,23
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293726312,1795293726335,23
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293726312,1795293726335,23
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293726312,1795293726336,24
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-203,Normal,1795293726312,1795293726336,24
+operador03,Comuna 3 (San Antonio / El Peñón),T-304,SinServicio,1795293726575,1795293726651,76
+operador15,Comuna 3 (San Antonio / El Peñón),T-304,SinServicio,1795293726575,1795293726651,76
+operador07,Comuna 3 (San Antonio / El Peñón),T-304,SinServicio,1795293726575,1795293726651,76
+operador11,Comuna 3 (San Antonio / El Peñón),T-304,SinServicio,1795293726575,1795293726652,77
+operador19,Comuna 3 (San Antonio / El Peñón),T-304,SinServicio,1795293726575,1795293726652,77
+operador23,Comuna 3 (San Antonio / El Peñón),T-304,SinServicio,1795293726575,1795293726652,77
+operador27,Comuna 3 (San Antonio / El Peñón),T-304,SinServicio,1795293726575,1795293726652,77
+operador15,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293728562,1795293728581,19
+operador11,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293728562,1795293728581,19
+operador07,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293728562,1795293728581,19
+operador03,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293728562,1795293728581,19
+operador27,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293728562,1795293728582,20
+operador19,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293728562,1795293728582,20
+operador23,Comuna 3 (San Antonio / El Peñón),T-303,Normal,1795293728562,1795293728582,20
+operador04,Comuna 8 (Industrial / Salomia),T-404,SinServicio,1795293728825,1795293728906,81
+operador08,Comuna 8 (Industrial / Salomia),T-404,SinServicio,1795293728825,1795293728906,81
+operador16,Comuna 8 (Industrial / Salomia),T-404,SinServicio,1795293728825,1795293728906,81
+operador12,Comuna 8 (Industrial / Salomia),T-404,SinServicio,1795293728825,1795293728907,82
+operador24,Comuna 8 (Industrial / Salomia),T-404,SinServicio,1795293728825,1795293728907,82
+operador20,Comuna 8 (Industrial / Salomia),T-404,SinServicio,1795293728825,1795293728907,82
+operador28,Comuna 8 (Industrial / Salomia),T-404,SinServicio,1795293728825,1795293728907,82
+operador09,Comuna 2 (Granada / Santa Mónica),T-105,SinServicio,1795293730088,1795293730158,70
+operador05,Comuna 2 (Granada / Santa Mónica),T-105,SinServicio,1795293730088,1795293730158,70
+operador01,Comuna 2 (Granada / Santa Mónica),T-105,SinServicio,1795293730088,1795293730159,71
+operador13,Comuna 2 (Granada / Santa Mónica),T-105,SinServicio,1795293730088,1795293730159,71
+operador25,Comuna 2 (Granada / Santa Mónica),T-105,SinServicio,1795293730088,1795293730159,71
+operador21,Comuna 2 (Granada / Santa Mónica),T-105,SinServicio,1795293730088,1795293730160,72
+operador17,Comuna 2 (Granada / Santa Mónica),T-105,SinServicio,1795293730088,1795293730160,72
+operador29,Comuna 2 (Granada / Santa Mónica),T-105,SinServicio,1795293730088,1795293730161,73
+operador08,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293730812,1795293730834,22
+operador16,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293730812,1795293730835,23
+operador12,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293730812,1795293730835,23
+operador04,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293730812,1795293730835,23
+operador24,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293730812,1795293730835,23
+operador28,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293730812,1795293730836,24
+operador20,Comuna 8 (Industrial / Salomia),T-403,Normal,1795293730812,1795293730836,24
+operador09,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293732074,1795293732093,19
+operador13,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293732074,1795293732093,19
+operador01,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293732074,1795293732094,20
+operador05,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293732074,1795293732094,20
+operador25,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293732074,1795293732094,20
+operador17,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293732074,1795293732094,20
+operador21,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293732074,1795293732094,20
+operador29,Comuna 2 (Granada / Santa Mónica),T-104,Normal,1795293732074,1795293732094,20
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-205,SinServicio,1795293732338,1795293732403,65
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-205,SinServicio,1795293732338,1795293732403,65
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-205,SinServicio,1795293732338,1795293732404,66
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-205,SinServicio,1795293732338,1795293732404,66
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-205,SinServicio,1795293732338,1795293732404,66
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-205,SinServicio,1795293732338,1795293732404,66
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-205,SinServicio,1795293732338,1795293732405,67
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-205,SinServicio,1795293732338,1795293732405,67
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293734324,1795293734341,17
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293734324,1795293734341,17
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293734324,1795293734341,17
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293734324,1795293734341,17
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293734324,1795293734342,18
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293734324,1795293734342,18
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293734324,1795293734342,18
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-204,Normal,1795293734324,1795293734342,18
+operador03,Comuna 3 (San Antonio / El Peñón),T-305,SinServicio,1795293734588,1795293734658,70
+operador07,Comuna 3 (San Antonio / El Peñón),T-305,SinServicio,1795293734588,1795293734658,70
+operador11,Comuna 3 (San Antonio / El Peñón),T-305,SinServicio,1795293734588,1795293734659,71
+operador15,Comuna 3 (San Antonio / El Peñón),T-305,SinServicio,1795293734588,1795293734659,71
+operador23,Comuna 3 (San Antonio / El Peñón),T-305,SinServicio,1795293734588,1795293734659,71
+operador19,Comuna 3 (San Antonio / El Peñón),T-305,SinServicio,1795293734588,1795293734659,71
+operador27,Comuna 3 (San Antonio / El Peñón),T-305,SinServicio,1795293734588,1795293734659,71
+operador03,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293736574,1795293736637,63
+operador07,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293736574,1795293736637,63
+operador15,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293736574,1795293736637,63
+operador11,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293736574,1795293736637,63
+operador19,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293736574,1795293736638,64
+operador23,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293736574,1795293736638,64
+operador27,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293736574,1795293736638,64
+operador12,Comuna 8 (Industrial / Salomia),T-405,SinServicio,1795293736838,1795293736902,64
+operador04,Comuna 8 (Industrial / Salomia),T-405,SinServicio,1795293736838,1795293736903,65
+operador08,Comuna 8 (Industrial / Salomia),T-405,SinServicio,1795293736838,1795293736903,65
+operador16,Comuna 8 (Industrial / Salomia),T-405,SinServicio,1795293736838,1795293736903,65
+operador20,Comuna 8 (Industrial / Salomia),T-405,SinServicio,1795293736838,1795293736903,65
+operador28,Comuna 8 (Industrial / Salomia),T-405,SinServicio,1795293736838,1795293736903,65
+operador24,Comuna 8 (Industrial / Salomia),T-405,SinServicio,1795293736838,1795293736903,65
+operador08,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293738824,1795293738846,22
+operador16,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293738824,1795293738846,22
+operador12,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293738824,1795293738846,22
+operador04,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293738824,1795293738846,22
+operador24,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293738824,1795293738847,23
+operador28,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293738824,1795293738847,23
+operador20,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293738824,1795293738847,23
+operador05,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293740087,1795293740106,19
+operador01,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293740087,1795293740106,19
+operador09,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293740087,1795293740107,20
+operador13,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293740087,1795293740107,20
+operador21,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293740087,1795293740107,20
+operador17,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293740087,1795293740107,20
+operador25,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293740087,1795293740108,21
+operador29,Comuna 2 (Granada / Santa Mónica),T-105,Normal,1795293740087,1795293740108,21
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293742336,1795293742351,15
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293742336,1795293742351,15
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293742336,1795293742352,16
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293742336,1795293742352,16
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293742336,1795293742352,16
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293742336,1795293742353,17
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293742336,1795293742353,17
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-205,Normal,1795293742336,1795293742353,17
+operador15,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293744587,1795293744607,20
+operador03,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293744587,1795293744607,20
+operador07,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293744587,1795293744607,20
+operador11,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293744587,1795293744607,20
+operador19,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293744587,1795293744608,21
+operador23,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293744587,1795293744608,21
+operador27,Comuna 3 (San Antonio / El Peñón),T-305,Normal,1795293744587,1795293744608,21
+operador04,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293746836,1795293746852,16
+operador08,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293746836,1795293746852,16
+operador16,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293746836,1795293746852,16
+operador12,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293746836,1795293746852,16
+operador20,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293746836,1795293746853,17
+operador24,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293746836,1795293746853,17
+operador28,Comuna 8 (Industrial / Salomia),T-405,Normal,1795293746836,1795293746853,17
+operador12,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293767924,1795293767960,36
+operador04,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293767924,1795293767961,37
+operador16,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293767924,1795293767961,37
+operador08,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293767924,1795293767961,37
+operador28,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293767924,1795293767961,37
+operador20,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293767924,1795293767961,37
+operador24,Comuna 8 (Industrial / Salomia),T-412,Alerta,1795293767924,1795293767962,38
+operador03,Comuna 3 (San Antonio / El Peñón),T-319,Alerta,1795293771762,1795293771785,23
+operador15,Comuna 3 (San Antonio / El Peñón),T-319,Alerta,1795293771762,1795293771785,23
+operador07,Comuna 3 (San Antonio / El Peñón),T-319,Alerta,1795293771762,1795293771785,23
+operador11,Comuna 3 (San Antonio / El Peñón),T-319,Alerta,1795293771762,1795293771785,23
+operador19,Comuna 3 (San Antonio / El Peñón),T-319,Alerta,1795293771762,1795293771785,23
+operador23,Comuna 3 (San Antonio / El Peñón),T-319,Alerta,1795293771762,1795293771786,24
+operador27,Comuna 3 (San Antonio / El Peñón),T-319,Alerta,1795293771762,1795293771786,24
+operador04,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293777924,1795293778585,661
+operador08,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293777924,1795293778585,661
+operador12,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293777924,1795293778585,661
+operador16,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293777924,1795293778585,661
+operador24,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293777924,1795293778586,662
+operador28,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293777924,1795293778586,662
+operador20,Comuna 8 (Industrial / Salomia),T-412,Normal,1795293777924,1795293778586,662
+operador11,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293781762,1795293781784,22
+operador15,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293781762,1795293781784,22
+operador03,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293781762,1795293781785,23
+operador07,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293781762,1795293781785,23
+operador27,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293781762,1795293781785,23
+operador19,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293781762,1795293781786,24
+operador23,Comuna 3 (San Antonio / El Peñón),T-319,Normal,1795293781762,1795293781786,24
+operador15,Comuna 3 (San Antonio / El Peñón),T-312,Alerta,1795293812674,1795293812707,33
+operador03,Comuna 3 (San Antonio / El Peñón),T-312,Alerta,1795293812674,1795293812707,33
+operador11,Comuna 3 (San Antonio / El Peñón),T-312,Alerta,1795293812674,1795293812707,33
+operador07,Comuna 3 (San Antonio / El Peñón),T-312,Alerta,1795293812674,1795293812707,33
+operador19,Comuna 3 (San Antonio / El Peñón),T-312,Alerta,1795293812674,1795293812707,33
+operador27,Comuna 3 (San Antonio / El Peñón),T-312,Alerta,1795293812674,1795293812707,33
+operador23,Comuna 3 (San Antonio / El Peñón),T-312,Alerta,1795293812674,1795293812708,34
+operador03,Comuna 3 (San Antonio / El Peñón),T-312,Normal,1795293822674,1795293822690,16
+operador07,Comuna 3 (San Antonio / El Peñón),T-312,Normal,1795293822674,1795293822690,16
+operador11,Comuna 3 (San Antonio / El Peñón),T-312,Normal,1795293822674,1795293822691,17
+operador15,Comuna 3 (San Antonio / El Peñón),T-312,Normal,1795293822674,1795293822691,17
+operador19,Comuna 3 (San Antonio / El Peñón),T-312,Normal,1795293822674,1795293822691,17
+operador23,Comuna 3 (San Antonio / El Peñón),T-312,Normal,1795293822674,1795293822691,17
+operador27,Comuna 3 (San Antonio / El Peñón),T-312,Normal,1795293822674,1795293822692,18
+operador08,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293858937,1795293858975,38
+operador04,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293858937,1795293858975,38
+operador16,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293858937,1795293858975,38
+operador12,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293858937,1795293858976,39
+operador24,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293858937,1795293858976,39
+operador20,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293858937,1795293858976,39
+operador28,Comuna 8 (Industrial / Salomia),T-413,Alerta,1795293858937,1795293858977,40
+operador16,Comuna 8 (Industrial / Salomia),T-404,Alerta,1795293865824,1795293865863,39
+operador08,Comuna 8 (Industrial / Salomia),T-404,Alerta,1795293865824,1795293865863,39
+operador12,Comuna 8 (Industrial / Salomia),T-404,Alerta,1795293865824,1795293865863,39
+operador04,Comuna 8 (Industrial / Salomia),T-404,Alerta,1795293865824,1795293865863,39
+operador24,Comuna 8 (Industrial / Salomia),T-404,Alerta,1795293865824,1795293865864,40
+operador28,Comuna 8 (Industrial / Salomia),T-404,Alerta,1795293865824,1795293865864,40
+operador20,Comuna 8 (Industrial / Salomia),T-404,Alerta,1795293865824,1795293865864,40
+operador08,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293868936,1795293868951,15
+operador12,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293868936,1795293868951,15
+operador04,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293868936,1795293868951,15
+operador16,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293868936,1795293868951,15
+operador24,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293868936,1795293868952,16
+operador20,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293868936,1795293868952,16
+operador28,Comuna 8 (Industrial / Salomia),T-413,Normal,1795293868936,1795293868952,16
+operador04,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293875824,1795293875841,17
+operador12,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293875824,1795293875841,17
+operador16,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293875824,1795293875842,18
+operador08,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293875824,1795293875842,18
+operador20,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293875824,1795293875842,18
+operador28,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293875824,1795293875842,18
+operador24,Comuna 8 (Industrial / Salomia),T-404,Normal,1795293875824,1795293875842,18
+operador03,Comuna 3 (San Antonio / El Peñón),T-304,Alerta,1795293950574,1795293950617,43
+operador11,Comuna 3 (San Antonio / El Peñón),T-304,Alerta,1795293950574,1795293950617,43
+operador15,Comuna 3 (San Antonio / El Peñón),T-304,Alerta,1795293950574,1795293950617,43
+operador07,Comuna 3 (San Antonio / El Peñón),T-304,Alerta,1795293950574,1795293950617,43
+operador19,Comuna 3 (San Antonio / El Peñón),T-304,Alerta,1795293950574,1795293950618,44
+operador27,Comuna 3 (San Antonio / El Peñón),T-304,Alerta,1795293950574,1795293950618,44
+operador23,Comuna 3 (San Antonio / El Peñón),T-304,Alerta,1795293950574,1795293950618,44
+operador07,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293960574,1795293960710,136
+operador11,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293960574,1795293960710,136
+operador03,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293960574,1795293960711,137
+operador23,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293960574,1795293960711,137
+operador15,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293960574,1795293960711,137
+operador27,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293960574,1795293960711,137
+operador19,Comuna 3 (San Antonio / El Peñón),T-304,Normal,1795293960574,1795293960712,138
+operador12,Comuna 8 (Industrial / Salomia),T-410,Alerta,1795293969899,1795293969938,39
+operador08,Comuna 8 (Industrial / Salomia),T-410,Alerta,1795293969899,1795293969939,40
+operador04,Comuna 8 (Industrial / Salomia),T-410,Alerta,1795293969899,1795293969939,40
+operador16,Comuna 8 (Industrial / Salomia),T-410,Alerta,1795293969899,1795293969939,40
+operador24,Comuna 8 (Industrial / Salomia),T-410,Alerta,1795293969899,1795293969939,40
+operador28,Comuna 8 (Industrial / Salomia),T-410,Alerta,1795293969899,1795293969939,40
+operador20,Comuna 8 (Industrial / Salomia),T-410,Alerta,1795293969899,1795293969940,41
+operador08,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293979899,1795293979920,21
+operador12,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293979899,1795293979920,21
+operador04,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293979899,1795293979921,22
+operador16,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293979899,1795293979921,22
+operador24,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293979899,1795293979921,22
+operador28,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293979899,1795293979921,22
+operador20,Comuna 8 (Industrial / Salomia),T-410,Normal,1795293979899,1795293979921,22
+operador07,Comuna 3 (San Antonio / El Peñón),T-315,Alerta,1795293993712,1795293993748,36
+operador15,Comuna 3 (San Antonio / El Peñón),T-315,Alerta,1795293993712,1795293993749,37
+operador03,Comuna 3 (San Antonio / El Peñón),T-315,Alerta,1795293993712,1795293993749,37
+operador11,Comuna 3 (San Antonio / El Peñón),T-315,Alerta,1795293993712,1795293993749,37
+operador23,Comuna 3 (San Antonio / El Peñón),T-315,Alerta,1795293993712,1795293993749,37
+operador19,Comuna 3 (San Antonio / El Peñón),T-315,Alerta,1795293993712,1795293993749,37
+operador27,Comuna 3 (San Antonio / El Peñón),T-315,Alerta,1795293993712,1795293993750,38
+operador04,Comuna 8 (Industrial / Salomia),T-401,Alerta,1795293996787,1795293996862,75
+operador08,Comuna 8 (Industrial / Salomia),T-401,Alerta,1795293996787,1795293996862,75
+operador12,Comuna 8 (Industrial / Salomia),T-401,Alerta,1795293996787,1795293996862,75
+operador16,Comuna 8 (Industrial / Salomia),T-401,Alerta,1795293996787,1795293996863,76
+operador24,Comuna 8 (Industrial / Salomia),T-401,Alerta,1795293996787,1795293996863,76
+operador20,Comuna 8 (Industrial / Salomia),T-401,Alerta,1795293996787,1795293996863,76
+operador28,Comuna 8 (Industrial / Salomia),T-401,Alerta,1795293996787,1795293996863,76
+operador07,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795294003712,1795294003733,21
+operador15,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795294003712,1795294003733,21
+operador03,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795294003712,1795294003733,21
+operador11,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795294003712,1795294003733,21
+operador23,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795294003712,1795294003734,22
+operador19,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795294003712,1795294003734,22
+operador27,Comuna 3 (San Antonio / El Peñón),T-315,Normal,1795294003712,1795294003734,22
+operador04,Comuna 8 (Industrial / Salomia),T-401,Normal,1795294006787,1795294006805,18
+operador12,Comuna 8 (Industrial / Salomia),T-401,Normal,1795294006787,1795294006806,19
+operador16,Comuna 8 (Industrial / Salomia),T-401,Normal,1795294006787,1795294006806,19
+operador08,Comuna 8 (Industrial / Salomia),T-401,Normal,1795294006787,1795294006806,19
+operador20,Comuna 8 (Industrial / Salomia),T-401,Normal,1795294006787,1795294006806,19
+operador28,Comuna 8 (Industrial / Salomia),T-401,Normal,1795294006787,1795294006807,20
+operador24,Comuna 8 (Industrial / Salomia),T-401,Normal,1795294006787,1795294006807,20
+operador04,Comuna 8 (Industrial / Salomia),T-402,Alerta,1795294008799,1795294008834,35
+operador08,Comuna 8 (Industrial / Salomia),T-402,Alerta,1795294008799,1795294008834,35
+operador16,Comuna 8 (Industrial / Salomia),T-402,Alerta,1795294008799,1795294008835,36
+operador12,Comuna 8 (Industrial / Salomia),T-402,Alerta,1795294008799,1795294008835,36
+operador20,Comuna 8 (Industrial / Salomia),T-402,Alerta,1795294008799,1795294008835,36
+operador24,Comuna 8 (Industrial / Salomia),T-402,Alerta,1795294008799,1795294008835,36
+operador28,Comuna 8 (Industrial / Salomia),T-402,Alerta,1795294008799,1795294008836,37
+operador01,Comuna 2 (Granada / Santa Mónica),T-115,Alerta,1795294009211,1795294009285,74
+operador13,Comuna 2 (Granada / Santa Mónica),T-115,Alerta,1795294009211,1795294009285,74
+operador09,Comuna 2 (Granada / Santa Mónica),T-115,Alerta,1795294009211,1795294009285,74
+operador05,Comuna 2 (Granada / Santa Mónica),T-115,Alerta,1795294009211,1795294009286,75
+operador17,Comuna 2 (Granada / Santa Mónica),T-115,Alerta,1795294009211,1795294009286,75
+operador29,Comuna 2 (Granada / Santa Mónica),T-115,Alerta,1795294009211,1795294009286,75
+operador25,Comuna 2 (Granada / Santa Mónica),T-115,Alerta,1795294009211,1795294009286,75
+operador21,Comuna 2 (Granada / Santa Mónica),T-115,Alerta,1795294009211,1795294009286,75
+operador04,Comuna 8 (Industrial / Salomia),T-402,Normal,1795294018799,1795294018819,20
+operador16,Comuna 8 (Industrial / Salomia),T-402,Normal,1795294018799,1795294018819,20
+operador08,Comuna 8 (Industrial / Salomia),T-402,Normal,1795294018799,1795294018820,21
+operador12,Comuna 8 (Industrial / Salomia),T-402,Normal,1795294018799,1795294018820,21
+operador20,Comuna 8 (Industrial / Salomia),T-402,Normal,1795294018799,1795294018820,21
+operador24,Comuna 8 (Industrial / Salomia),T-402,Normal,1795294018799,1795294018820,21
+operador28,Comuna 8 (Industrial / Salomia),T-402,Normal,1795294018799,1795294018820,21
+operador01,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795294019211,1795294019229,18
+operador05,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795294019211,1795294019229,18
+operador09,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795294019211,1795294019229,18
+operador13,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795294019211,1795294019229,18
+operador17,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795294019211,1795294019229,18
+operador21,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795294019211,1795294019230,19
+operador25,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795294019211,1795294019230,19
+operador29,Comuna 2 (Granada / Santa Mónica),T-115,Normal,1795294019211,1795294019230,19
+operador11,Comuna 3 (San Antonio / El Peñón),T-307,Alerta,1795294023611,1795294024198,587
+operador07,Comuna 3 (San Antonio / El Peñón),T-307,Alerta,1795294023611,1795294024198,587
+operador15,Comuna 3 (San Antonio / El Peñón),T-307,Alerta,1795294023611,1795294024198,587
+operador03,Comuna 3 (San Antonio / El Peñón),T-307,Alerta,1795294023611,1795294024198,587
+operador27,Comuna 3 (San Antonio / El Peñón),T-307,Alerta,1795294023611,1795294024199,588
+operador23,Comuna 3 (San Antonio / El Peñón),T-307,Alerta,1795294023611,1795294024199,588
+operador19,Comuna 3 (San Antonio / El Peñón),T-307,Alerta,1795294023611,1795294024199,588
+operador03,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795294033611,1795294033625,14
+operador07,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795294033611,1795294033625,14
+operador11,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795294033611,1795294033625,14
+operador15,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795294033611,1795294033625,14
+operador19,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795294033611,1795294033625,14
+operador27,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795294033611,1795294033626,15
+operador23,Comuna 3 (San Antonio / El Peñón),T-307,Normal,1795294033611,1795294033626,15
+operador02,Comuna 22 (Ciudad Jardín / Pance),T-210,Alerta,1795294099399,1795294099435,36
+operador14,Comuna 22 (Ciudad Jardín / Pance),T-210,Alerta,1795294099399,1795294099435,36
+operador06,Comuna 22 (Ciudad Jardín / Pance),T-210,Alerta,1795294099399,1795294099436,37
+operador10,Comuna 22 (Ciudad Jardín / Pance),T-210,Alerta,1795294099399,1795294099436,37
+operador18,Comuna 22 (Ciudad Jardín / Pance),T-210,Alerta,1795294099399,1795294099436,37
+operador22,Comuna 22 (Ciudad Jardín / Pance),T-210,Alerta,1795294099399,1795294099436,37
+operador30,Comuna 22 (Ciudad Jardín / Pance),T-210,Alerta,1795294099399,1795294099436,37
+operador26,Comuna 22 (Ciudad Jardín / Pance),T-210,Alerta,1795294099399,1795294099436,37
+operador01,Comuna 2 (Granada / Santa Mónica),T-107,Alerta,1795294107112,1795294107150,38
+operador09,Comuna 2 (Granada / Santa Mónica),T-107,Alerta,1795294107112,1795294107150,38
+operador05,Comuna 2 (Granada / Santa Mónica),T-107,Alerta,1795294107112,1795294107150,38
+operador13,Comuna 2 (Granada / Santa Mónica),T-107,Alerta,1795294107112,1795294107150,38
+operador17,Comuna 2 (Granada / Santa Mónica),T-107,Alerta,1795294107112,1795294107150,38
+operador25,Comuna 2 (Granada / Santa Mónica),T-107,Alerta,1795294107112,1795294107150,38
+operador21,Comuna 2 (Granada / Santa Mónica),T-107,Alerta,1795294107112,1795294107151,39
+operador29,Comuna 2 (Granada / Santa Mónica),T-107,Alerta,1795294107112,1795294107151,39

@@ -1,0 +1,23 @@
+carpeta=resultados/experimentos/a1f-20261121b-p3-monolito/monolito/r1
+servicio=monolito
+modo=jdbc
+sincronizar=simulador
+matar_en_s=120
+relanzar_tras_s=30
+t_sync_ms=1795303482960
+pid_antes=839978
+puerto=8900
+uptime_s=127
+t_kill_ms=1795303602977
+t_muerto_ms=1795303603083
+log_antes_caida=logs/monolito.antes-caida.log
+t_primer_intento_ms=1795303633094
+intentos_relanzar=1
+motivo_fallos=(ninguno)
+t_relanzar_ms=1795303633099
+t_escuchando_ms=1795303633750
+pid_nuevo=841395
+escuchando_menos_kill_ms=30773
+puerto_nuevo=8900
+estado_recuperado=[monolito] estado recuperado: 46 transformadores
+CAIDA_OK

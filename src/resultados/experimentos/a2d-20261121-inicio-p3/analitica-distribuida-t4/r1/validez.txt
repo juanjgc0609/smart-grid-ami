@@ -1,0 +1,12 @@
+caso=inicio
+trabajadores=3
+filasTransformador=960
+filasCircuito=48
+tareasReasignadas=0
+filasSinCuadrar=0
+trabajadoresOmitidos=1
+comparacion_control_circuito.txt: IGUALES
+comparacion_control_transformador.txt: IGUALES
+comparacion_referencia_circuito.txt: IGUALES
+comparacion_referencia_transformador.txt: IGUALES
+VALIDA

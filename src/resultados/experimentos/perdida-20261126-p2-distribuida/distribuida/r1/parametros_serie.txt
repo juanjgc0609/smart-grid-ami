@@ -1,0 +1,11 @@
+fecha=2026-11-27T00:07:30-05:00
+serie=perdida-20261126
+etiqueta=perdida-20261126-p2-distribuida
+destino=distribuida
+maquina=205m05
+version=120c19d
+config_dir=/home/usuario/ami/config-a1f-8000
+factor=30 duracion_s=600 semilla=42 sonda_s=780 drenaje_s=120 operadores=30
+perdida=0.3 perder_ack=0.0 corte_seg=0 corte_inicio_seg=0
+eventos=/home/usuario/ami/eventos_a1_f30_20261119.csv
+alcance=parte de perdida del 30 % del Escenario 2; corte de 60 s del protocolo: corte_seg=0 (inicio PENDIENTE)

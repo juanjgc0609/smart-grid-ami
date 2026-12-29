@@ -1,0 +1,3 @@
+caso,n_corridas,D_ms,n_filas,p50,p95,p99,max,cumple_p95_5000,paredMs_media,paredMs_desv,dif_vs_a2d_ms,dif_vs_5a_ms,receptores_esperados,receptores_recibidos,cumple_e3
+control,3,414408,5016,57,150,500,847,SI,,,,,2250,2250,SI
+a2c,3,414408,1043,124771,293218,387748,387859,NO,414408.3,1111.8,-11593.7,-8493.7,2250,571,NO

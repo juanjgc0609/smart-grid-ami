@@ -1,0 +1,21 @@
+fecha=2026-11-16T21:12:10-05:00
+hostname=205m05
+git_head=c2c68ba (de VERSION_GIT.txt)
+git_estado=desconocido (despliegue sin .git)
+java:
+openjdk version "17.0.21.0.3" 2026-10-24 LTS
+OpenJDK Runtime Environment (build 17.0.21.0.3+5-LTS)
+OpenJDK 64-Bit Server VM (build 17.0.21.0.3+5-LTS, mixed mode, sharing)
+destino=distribuida
+modo_datos=jdbc
+trabajadores=4
+repeticion=3
+al_fallar=continuar
+AMI_ESPERA_SEG=45
+antes_de_cada_rep=AMI_LIMPIAR_CONFIRMA=smartgrid bash scripts/limpiar_bd.sh && dd if=/home/usuario/ami_datos/dataset_anual_completo/telemetria_ami_piloto.csv iflag=nocache count=0 status=none
+despues_de_cada_rep=bash scripts/conteo_bd.sh --balances "$AMI_REP_DIR/balances_bd.csv"
+limite_lanzador_seg=3600
+espera_trabajadores_seg=10
+
+comando_servidor=bash /home/usuario/ami/src/scripts/iniciar_distribuida.sh --jdbc --trabajadores 4 
+comando_lanzador=cliente-operador/build/install/cliente-operador/bin/lanzador-analitica resultados/experimentos/s15-5a/analitica-distribuida-t4/r3/config/lanzador-analitica.cfg --Lanzador.MesDesde=1 --Lanzador.MesHasta=12 --Lanzador.Transformadores= --Lanzador.Trabajadores=4 --Lanzador.Etiqueta=s15-5a-analitica-distribuida-t4-r3 --Lanzador.EscribirCsv=1 --Ami.ResultadosCarpeta=resultados/experimentos/s15-5a/analitica-distribuida-t4/r3/analitica 

@@ -1,0 +1,23 @@
+fecha=2026-11-21T21:55:18-05:00
+hostname=205m05
+git_head=09c40d8 (de VERSION_GIT.txt)
+git_estado=desconocido (despliegue sin .git)
+java:
+openjdk version "17.0.21.0.3" 2026-10-24 LTS
+OpenJDK Runtime Environment (build 17.0.21.0.3+5-LTS)
+OpenJDK 64-Bit Server VM (build 17.0.21.0.3+5-LTS, mixed mode, sharing)
+destino=distribuida
+modo_datos=jdbc
+repeticion=1
+trabajadores=4
+sonda_seg=1080
+sonda_vigilancia_seg=0
+operadores=30
+al_fallar=abortar
+AMI_ESPERA_SEG=45
+drenar_seg=120
+antes_de_cada_rep=AMI_LIMPIAR_CONFIRMA=smartgrid bash scripts/limpiar_bd.sh && dd if="/home/usuario/ami_datos/dataset_anual_completo/telemetria_ami_piloto.csv" iflag=nocache count=0 status=none
+despues_de_cada_rep=bash scripts/conteo_bd.sh "$AMI_REP_DIR/conteo_bd.csv" && bash scripts/conteo_bd.sh --balances "$AMI_REP_DIR/balances_bd.csv"
+comando_servidor=bash /home/usuario/ami/src/scripts/iniciar_distribuida.sh --jdbc --trabajadores 4 
+comando_simulador=bash /home/usuario/ami/src/scripts/iniciar_simulador.sh distribuida --Simulador.Modo=replay --Simulador.Semilla=42 --Simulador.Factor=30 --Simulador.DuracionSeg=900 --Simulador.Desde=2025-01-31 --Simulador.Hasta=2025-02-02 --Simulador.Transformadores=todos --Simulador.Terminal=false --Simulador.TerminalesCampo=2 --Simulador.TerminalCadenciaTicks=10 --Simulador.ProbCritico=0.0 --Simulador.EventosProgramados=/home/usuario/ami/eventos_a2c_f30_i70_p3.csv --Dataset.Carpeta=/home/usuario/ami_datos/dataset_anual_completo --Indice.Carpeta=/home/usuario/ami/indice --Fallos.Perdida=0.0 --Fallos.PerderAck=0.0 --Fallos.CorteInicioSeg=0 --Fallos.CorteSeg=0 --Simulador.IdCorrida=a2c-20261121-a2c-p3-distribuida-r1 --Simulador.Outbox=outbox --Resultados.Carpeta=resultados/experimentos/a2c-20261121-a2c-p3/distribuida/r1/simulador 
+comando_sonda=bash /home/usuario/ami/src/scripts/iniciar_sonda.sh --Sonda.IdCorrida=a2c-20261121-a2c-p3-distribuida-r1 --Sonda.CarpetaSalida=resultados/experimentos/a2c-20261121-a2c-p3/distribuida/r1/sonda --Sonda.DuracionSeg=1080 --Sonda.Operadores=30 --Cliente.Modo=registro --Registro.Proxy=RegistroServicios:tcp\ -h\ 127.0.0.1\ -p\ 8000 

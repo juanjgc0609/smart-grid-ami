@@ -1,0 +1,85 @@
+// Modulo compartido: contrato Slice + logica de dominio usada por monolito y distribuida
+plugins {
+    id 'java-library'
+    id 'com.zeroc.gradle.ice-builder.slice'
+}
+
+slice {
+    // Si ICE_HOME esta definida se usa; si no, slice2java debe estar en el PATH (/usr/bin en Linux)
+    if (System.getenv('ICE_HOME')) {
+        iceHome = System.getenv('ICE_HOME')
+    }
+    java {
+        files = [file('src/main/slice/ami.ice')]
+    }
+}
+
+// Driver JDBC solo para las tareas cargarDatos y ejecutarSql. Es una configuracion propia (no se publica):
+// asi el driver NO llega a simulador-ami ni a cliente-operador, que dependen de :comun.
+configurations {
+    utilidadesBd {
+        canBeConsumed = false
+        canBeResolved = true
+    }
+}
+
+dependencies {
+    api 'com.zeroc:ice:3.7.9'                         // lo heredan todos los modulos
+    utilidadesBd 'org.postgresql:postgresql:42.7.4'
+    // JDBC para las pruebas de integracion; monolito-base y repositorio lo declaran como runtimeOnly
+    testRuntimeOnly 'org.postgresql:postgresql:42.7.4'
+}
+
+// Parte "-Pargs" en argumentos separados por espacios; respeta las comillas dobles ("ruta con espacios").
+def partirArgumentos = { String texto ->
+    def lista = []
+    def actual = new StringBuilder()
+    boolean entreComillas = false
+    boolean hayAlgo = false
+    texto.each { String ch ->
+        if (ch == '"') {
+            entreComillas = !entreComillas
+            hayAlgo = true
+        } else if (Character.isWhitespace(ch.charAt(0)) && !entreComillas) {
+            if (hayAlgo) {
+                lista << actual.toString()
+                actual.setLength(0)
+                hayAlgo = false
+            }
+        } else {
+            actual.append(ch)
+            hayAlgo = true
+        }
+    }
+    if (hayAlgo) {
+        lista << actual.toString()
+    }
+    return lista
+}
+
+// Utilidades de linea de comandos, sin armar el classpath a mano. Los argumentos van en -Pargs="...".
+// Ejemplo: ./gradlew :comun:generarMuestra -Pargs="datos-muestra/m1"
+// Las rutas relativas se cuentan desde proyecto/src. Para rutas con espacios use comillas dobles dentro de -Pargs.
+def tareaMain = { String nombre, String clase, String descripcion, boolean conJdbc ->
+    tasks.register(nombre, JavaExec) {
+        group = 'utilidades'
+        description = descripcion
+        classpath = conJdbc ? sourceSets.main.runtimeClasspath + configurations.utilidadesBd
+                            : sourceSets.main.runtimeClasspath
+        mainClass = clase
+        workingDir = rootProject.projectDir       // las rutas relativas se cuentan desde proyecto/src
+        if (project.hasProperty('args')) {
+            args = partirArgumentos(project.property('args').toString())
+        }
+    }
+}
+tareaMain('generarMuestra', 'ami.comun.muestra.GeneradorMuestra', 'Genera un dataset sintetico pequeno', false)
+tareaMain('construirIndice', 'ami.comun.dataset.ConstructorIndice', 'Construye el indice de offsets de la telemetria', false)
+tareaMain('analiticaLocal', 'ami.comun.analitica.AnaliticaLocalMain', 'Analitica secuencial validada contra la referencia', false)
+
+// Con base de datos: leen AMI_BD_URL, AMI_BD_USUARIO y AMI_BD_CLAVE del entorno (la clave nunca va en archivos).
+//   ./gradlew :comun:cargarDatos -Pargs="datos-muestra/m1"
+//   ./gradlew :comun:ejecutarSql -Pargs="sql/01_esquema.sql sql/02_semilla.sql"
+tareaMain('cargarDatos', 'ami.comun.persistencia.CargadorDatos', 'Carga topologia y referencia a PostgreSQL', true)
+tareaMain('ejecutarSql', 'ami.comun.persistencia.EjecutorSql', 'Ejecuta scripts .sql contra PostgreSQL', true)
+tareaMain('consultaSql', 'ami.comun.persistencia.ConsultaSqlMain', 'Ejecuta un SELECT por archivo .sql y lo guarda en CSV', true)

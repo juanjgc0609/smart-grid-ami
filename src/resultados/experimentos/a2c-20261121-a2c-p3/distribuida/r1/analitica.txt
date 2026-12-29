@@ -1,0 +1,10 @@
+carpeta=resultados/experimentos/a2c-20261121-a2c-p3/distribuida/r1
+trabajadores=4
+lanzar_en_s=60
+t_sync_ms=1795316156613
+t_lanzar_ms=1795316216620
+comando_lanzador=cliente-operador/build/install/cliente-operador/bin/lanzador-analitica resultados/experimentos/a2c-20261121-a2c-p3/distribuida/r1/config/lanzador-analitica.cfg --Lanzador.MesDesde=1 --Lanzador.MesHasta=12 --Lanzador.Transformadores= --Lanzador.Trabajadores=4 --Lanzador.Etiqueta=a2c-20261121-a2c-p3-distribuida-r1 --Lanzador.EscribirCsv=1 --Ami.ResultadosCarpeta=resultados/experimentos/a2c-20261121-a2c-p3/distribuida/r1/analitica 
+t_fin_ms=1795316631297
+t_sim_fin_ms=
+codigo_lanzador=0
+ANALITICA_OK

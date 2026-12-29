@@ -1,0 +1,15 @@
+carpeta=resultados/experimentos/a1f-20261121-p1-cola/distribuida/r1
+servicio=cola
+modo=jdbc
+sincronizar=simulador
+matar_en_s=120
+relanzar_tras_s=30
+t_sync_ms=1795276460986
+pid_antes=647816
+puerto=10020
+uptime_s=135
+t_kill_ms=1795276581002
+t_muerto_ms=1795276581108
+log_antes_caida=logs/cola.antes-caida.log
+t_relanzar_ms=1795276611124
+CAIDA_FALLIDA: no arranco el relanzamiento (vea caida_relanzamiento.log)
